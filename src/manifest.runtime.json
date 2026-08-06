@@ -1,0 +1,120 @@
+{
+  "action": {
+    "default_title": "Click to open panel"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+M",
+        "linux": "Ctrl+M",
+        "mac": "MacCtrl+M"
+      }
+    },
+    "fast_action": {
+      "description": "__MSG_page_summary_shortcut__",
+      "suggested_key": {
+        "default": "Alt+C",
+        "linux": "Alt+C",
+        "mac": "Alt+C"
+      }
+    },
+    "screenshot_action": {
+      "description": "__MSG_screenshot_shortcut__",
+      "suggested_key": {
+        "default": "Alt+K",
+        "linux": "Alt+K",
+        "mac": "Alt+K"
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "js": [
+        "subtitle/injector.js"
+      ],
+      "matches": [
+        "*://*.youtube.com/watch*"
+      ],
+      "run_at": "document_start"
+    },
+    {
+      "js": [
+        "langchainModules.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    },
+    {
+      "css": [
+        "content-script.css"
+      ],
+      "js": [
+        "offline-patch.js",
+        "subtitle/subtitle-core.js",
+        "subtitle/subtitle-runtime.js",
+        "subtitle/subtitle-content-service.js",
+        "content-script.js",
+        "youtulong-cache.js",
+        "youtulong-cache-page.js",
+        "youtulong-subtitle-diagnostics-inline.js"
+      ],
+      "matches": [
+        "<all_urls>"
+      ]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval';"
+  },
+  "default_locale": "zh_CN",
+  "description": "__MSG_appDesc__",
+  "host_permissions": [
+    "<all_urls>",
+    "https://*.xiaohongshu.com/"
+  ],
+  "icons": {
+    "16": "images/logo/logo-16.png",
+    "32": "images/logo/logo-32.png",
+    "48": "images/logo/logo-48.png",
+    "128": "images/logo/logo-128.png"
+  },
+  "manifest_version": 3,
+  "name": "__MSG_appName__",
+  "options_ui": {
+    "open_in_tab": true,
+    "page": "options.html"
+  },
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "contextMenus",
+    "offscreen",
+    "cookies",
+    "scripting"
+  ],
+  "version": "2.0",
+  "version_name": "2.0",
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "src/subtitle/runtime.js",
+        "src/cache/runtime.js",
+        "src/cache/right-rail-occupancy.js",
+        "src/content-script/runtime.js",
+        "subtitle/subtitle-core.js",
+        "subtitle/subtitle-runtime.js",
+        "subtitle/inject.js",
+        "images/*",
+        "images/models/*"
+      ]
+    }
+  ]
+}

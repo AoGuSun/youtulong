@@ -1,0 +1,32 @@
+# OS / editor
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local agent / private notes
+.claude/
+CODING_LOG.md
+
+# Secrets & local config exports
+.env
+.env.*
+*.pem
+*credentials*
+youtulong-config-*.json
+**/youtulong-config-*.json
+
+# Dependencies / build debris
+node_modules/
+npm-debug.log*
+yarn-error.log*
+dist/
+build/
+.cache/
+
+# Optional local overrides
+manifest.local.json
+*.local.json

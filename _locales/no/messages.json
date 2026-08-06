@@ -1,0 +1,2354 @@
+{
+  "Add": {
+    "message": "Add"
+  },
+  "Blog_Post": {
+    "message": "Blog Post"
+  },
+  "Change_tone_to": {
+    "message": "Change tone to..."
+  },
+  "Chat": {
+    "message": "Chat"
+  },
+  "Chat_Page": {
+    "message": "Chat Page"
+  },
+  "Compose": {
+    "message": "Compose"
+  },
+  "Compose_input_placeholder": {
+    "message": "Describe in detail what you want to change"
+  },
+  "Compose_input_placeholder_write": {
+    "message": "Tell me what to write"
+  },
+  "Compose_more_parameters": {
+    "message": "More Draft Parameters"
+  },
+  "Compose_welcome_subtitle": {
+    "message": "Describe what you want to write and the AI will generate a draft for you"
+  },
+  "Compose_welcome_title": {
+    "message": "Draft with YoutuLong Copilot"
+  },
+  "Direct": {
+    "message": "Direct"
+  },
+  "DoubleClick": {
+    "message": "Double Click"
+  },
+  "DoubleClickScree": {
+    "message": "Double Click to Translate"
+  },
+  "Email": {
+    "message": "Email"
+  },
+  "Engaging": {
+    "message": "Engaging"
+  },
+  "Formal": {
+    "message": "Formal"
+  },
+  "Format": {
+    "message": "Format"
+  },
+  "FourFinger": {
+    "message": "Four-Finger Translation"
+  },
+  "Friendly": {
+    "message": "😊 Friendly"
+  },
+  "Funny": {
+    "message": "😀 Funny"
+  },
+  "GPT_4": {
+    "message": "GPT-4"
+  },
+  "Glarity_on_Gmail": {
+    "message": "View the Gmail Summary Guide"
+  },
+  "Glarity_on_Twitter": {
+    "message": "Experience the Twitter Summary"
+  },
+  "Google_Summarizer": {
+    "message": "Experience the Google Search Summary"
+  },
+  "Length": {
+    "message": "Length"
+  },
+  "Line_Voom": {
+    "message": "Line Voom"
+  },
+  "Long": {
+    "message": "Long"
+  },
+  "Make_Longer": {
+    "message": "Make Longer"
+  },
+  "Make_Shorter": {
+    "message": "Make Shorter"
+  },
+  "Medium": {
+    "message": "Medium"
+  },
+  "MiddleClick": {
+    "message": "Middle Click"
+  },
+  "Natural": {
+    "message": "Natural"
+  },
+  "News": {
+    "message": "News"
+  },
+  "PDF_Summarizer": {
+    "message": "View the PDF Summary Guide"
+  },
+  "Paragraph": {
+    "message": "Paragraph"
+  },
+  "Personable": {
+    "message": "Personable"
+  },
+  "Professional": {
+    "message": "🧐 Professional"
+  },
+  "Quote_Page": {
+    "message": "Quote Page"
+  },
+  "Quote_Page_Tip": {
+    "message": "When enabled, you can bring in the content of the current page as a reference when writing"
+  },
+  "Review_suggested": {
+    "message": "Review Suggested Content"
+  },
+  "Short": {
+    "message": "Short"
+  },
+  "Tell_AI_to": {
+    "message": "Tell AI to..."
+  },
+  "ThreeFinger": {
+    "message": "Three-Finger Translation"
+  },
+  "Tone": {
+    "message": "Tone"
+  },
+  "Tone_Auto": {
+    "message": "🤔 Auto"
+  },
+  "Tone_Formal": {
+    "message": "🙂 Formal"
+  },
+  "Translate_Page_by_Glarity_AI": {
+    "message": "View the Translation Guide"
+  },
+  "TripleClickScree": {
+    "message": "Triple Click to Translate"
+  },
+  "Try_again": {
+    "message": "Try Again"
+  },
+  "Twitter": {
+    "message": "Twitter"
+  },
+  "TwoFinger": {
+    "message": "Two-Finger Translation"
+  },
+  "WebChat_by_Glarity_AI": {
+    "message": "Chat with webpage"
+  },
+  "Youtube_Summarizer": {
+    "message": "Experience the YouTube Summary"
+  },
+  "advanced": {
+    "message": "Provider Requests"
+  },
+  "advanced_queries": {
+    "message": "Provider Requests"
+  },
+  "advanced_queries_size": {
+    "message": "$balance$ / $total$ Provider Requests",
+    "placeholders": {
+      "balance": {
+        "content": "$1",
+        "example": "0"
+      },
+      "total": {
+        "content": "$2",
+        "example": "0"
+      }
+    }
+  },
+  "advanced_search": {
+    "message": "Advanced Search"
+  },
+  "advanced_search_switch_tip": {
+    "message": "ChatGPT not supported. Please switch to a different mode."
+  },
+  "advanced_search_tip": {
+    "message": "Take more time to discover deep and accurate answer."
+  },
+  "aiAskYoutubeTip": {
+    "message": "Predicting the questions you might be interested in"
+  },
+  "ai_chapter": {
+    "message": "Key Moments"
+  },
+  "ai_chapter_lone_text_tip": {
+    "message": "Switch to 'YoutuLong Mode' for optimal Key Moments~"
+  },
+  "ai_not_responding": {
+    "message": "AI not responding"
+  },
+  "ai_search_option_quality": {
+    "message": "Quality"
+  },
+  "ai_search_option_quality_desc": {
+    "message": "Longer answers, more reference materials."
+  },
+  "ai_search_option_speed": {
+    "message": "Speed"
+  },
+  "ai_search_option_speed_desc": {
+    "message": "Quick mode for brief, instant content."
+  },
+  "ai_search_placeholder": {
+    "message": "Type in what you want to search"
+  },
+  "ai_search_submit": {
+    "message": "AI Search"
+  },
+  "ai_search_subtitle": {
+    "message": "Zero Ads, Zero Data Collection, Pure Results"
+  },
+  "ai_search_suggest_title": {
+    "message": "Try searching"
+  },
+  "ai_search_title": {
+    "message": "YoutuLong Search"
+  },
+  "aiprovider": {
+    "message": "AI Provider"
+  },
+  "always": {
+    "message": "Always"
+  },
+  "always_tip": {
+    "message": "AI automatically generates summaries for searches or YouTube videos"
+  },
+  "answer_questions": {
+    "message": "Answer questions"
+  },
+  "answer_questions_picture": {
+    "message": "Answer the questions within the picture"
+  },
+  "api_host": {
+    "message": "API endpoint"
+  },
+  "api_key": {
+    "message": "API key"
+  },
+  "appDesc": {
+    "message": "It is an AI video summary and Q&A assistant that supports YouTube video summaries, Q&A, and subtitle translation."
+  },
+  "appName": {
+    "message": "YoutuLong"
+  },
+  "ask": {
+    "message": "Ask"
+  },
+  "ask_ai": {
+    "message": "Click Me to Ask Questions"
+  },
+  "ask_ai_text": {
+    "message": "Ask the AI"
+  },
+  "ask_anything": {
+    "message": "Ask Me Anything"
+  },
+  "ask_chatGPT": {
+    "message": "Generate Summary"
+  },
+  "ask_docment_placeholder": {
+    "message": "Ask YoutuLong anything"
+  },
+  "ask_page_placeholder": {
+    "message": "Ask YoutuLong anything"
+  },
+  "ask_video_placeholder": {
+    "message": "Ask anything"
+  },
+  "ask_video_text": {
+    "message": "Ask about this video"
+  },
+  "asking_tip": {
+    "message": "YoutuLong is generating questions related to the keyword"
+  },
+  "auto": {
+    "message": "Auto"
+  },
+  "azure_use_desc": {
+    "message": "A research and development engineer utilizing Azure OpenAI services can benefit from a more stable service."
+  },
+  "back": {
+    "message": "Back"
+  },
+  "balance_total": {
+    "message": "Remaining/Total Count"
+  },
+  "basic": {
+    "message": "Basic"
+  },
+  "beta": {
+    "message": "beta"
+  },
+  "bilingual_control_menu_hide": {
+    "message": "Hide This Shortcut"
+  },
+  "bilingual_control_menu_item_disable": {
+    "message": "Disable Auto Bilingual"
+  },
+  "bilingual_control_menu_item_enable": {
+    "message": "Enable Bilingual"
+  },
+  "bilingual_control_menu_subtitle": {
+    "message": "Bilingual"
+  },
+  "bilingual_control_menu_title": {
+    "message": "Bilingual"
+  },
+  "bilingual_loading": {
+    "message": "Loading……"
+  },
+  "bilingual_tip": {
+    "message": "Enable Bilingual Subtitles"
+  },
+  "billed_annually": {
+    "message": "Billed annually"
+  },
+  "billing_basic": {
+    "message": "Provider Settings"
+  },
+  "billing_hot": {
+    "message": "🔥 HOT"
+  },
+  "blacklist_sites": {
+    "message": "Blacklist Sites"
+  },
+  "blacklist_sites_tip": {
+    "message": "Do not display YoutuLong icon on these sites (one URL per line)."
+  },
+  "brainstorm_content_ideas": {
+    "message": "Brainstorm content ideas"
+  },
+  "brainstorm_content_ideas_directions": {
+    "message": "for my new podcast on urban design"
+  },
+  "browser_limit_text": {
+    "message": "AI Chat is unavailable on this page due to browser restrictions. Please try on a different page"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "change_model": {
+    "message": "Switch Model"
+  },
+  "change_openai_api": {
+    "message": "If this keeps happening, change Al provider to OpenAl API in the extension options."
+  },
+  "change_shortcut_setting": {
+    "message": "Modify keyboard shortcut settings"
+  },
+  "changes_saved": {
+    "message": "Changes saved"
+  },
+  "chat_gpt4_exhausted": {
+    "message": "Your GPT4 credits have been exhausted. GPT3.5 is being used to respond."
+  },
+  "chat_history": {
+    "message": "Chat History"
+  },
+  "chat_image_with_ai": {
+    "message": "Chat image with AI"
+  },
+  "chat_input_placeholder": {
+    "message": "What can I help you with?"
+  },
+  "chat_placeholder": {
+    "message": "Ask YoutuLong Anything About This Page"
+  },
+  "chat_quota_used_up_free_plan": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue.",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "chat_quota_used_up_limited_plan": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue.",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "chat_quota_used_up_not_login": {
+    "message": "Configure an AI provider or API key in settings to continue.",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "chat_tip": {
+    "message": "Note: The asking feature will consume more of your key quota."
+  },
+  "chat_with_ai": {
+    "message": "Chat with AIbot"
+  },
+  "chat_with_ai_title": {
+    "message": "Chat with AI bots"
+  },
+  "chatgpt_auto_desc": {
+    "message": "Utilize appropriate models"
+  },
+  "chatgpt_default_desc": {
+    "message": "The default is unlimited for Free and Plus users."
+  },
+  "chatgpt_default_model": {
+    "message": "Default"
+  },
+  "chatgpt_gpt4_desc": {
+    "message": "GPT-4 is for Plus users and has a very limited quota."
+  },
+  "chatgpt_gpt4_model": {
+    "message": "GPT-4"
+  },
+  "chatgpt_gpt4o_desc": {
+    "message": "Browsing, advanced data analysis, and DALL-E"
+  },
+  "chatgpt_not_support_tranlation_tip": {
+    "message": "Due to weak concurrency capabilities, the ChatGPT webapp mode cannot support this translation engine. Please use other translation engine. Or switch to another AI provider"
+  },
+  "chatgpt_plugin": {
+    "message": "ChatGPT Plugin"
+  },
+  "chatgpt_use_desc": {
+    "message": "You must remain logged in to your ChatGPT account on the website. Stability may be inconsistent for both Plus users and free users because of OpenAI’s  restriction. It is recommended for ChatGPT Plus users."
+  },
+  "check_it_out": {
+    "message": "Check it out"
+  },
+  "claude": {
+    "message": "Claude"
+  },
+  "claude_web_use_desc": {
+    "message": "Claude is a powerful AI model, specializing in dissecting and comprehending extensive documents. You can sign up for an account on $link$.",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "<a href='https://claude.ai' target='_blank' rel='noopener noreferrer'>claude.ai</a>"
+      }
+    }
+  },
+  "clickClose": {
+    "message": "Click to collapse"
+  },
+  "clickOpen": {
+    "message": "Click to expand"
+  },
+  "comment_summary": {
+    "message": "Comment Summary"
+  },
+  "comment_summary_tip": {
+    "message": "Summary of support for Amazon products and YouTube video comments."
+  },
+  "confirm": {
+    "message": "Confirm"
+  },
+  "content": {
+    "message": "Content"
+  },
+  "context_menu_translate": {
+    "message": "Toggle Translate Page"
+  },
+  "copilot_chat_welcome_title": {
+    "message": "How can I help you today?"
+  },
+  "copy": {
+    "message": "Copy"
+  },
+  "copy_success": {
+    "message": "Copy success"
+  },
+  "copy_success_tip": {
+    "message": "Copied to the clipboard"
+  },
+  "count_day": {
+    "message": "$count$ /per day",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "create_ai_ask": {
+    "message": "Create Related Questions"
+  },
+  "create_personal_webpage": {
+    "message": "Create a personal webpage for me"
+  },
+  "create_personal_webpage_directions": {
+    "message": "after asking me three questions"
+  },
+  "create_qa": {
+    "message": "Create Q&A"
+  },
+  "create_qa_text": {
+    "message": "Generating Relevant Q&A"
+  },
+  "create_tweet": {
+    "message": "Create a tweet"
+  },
+  "create_twitter": {
+    "message": "Craft a Tweet for this Page"
+  },
+  "create_workout_plan": {
+    "message": "Create a workout plan"
+  },
+  "create_workout_plan_directions": {
+    "message": "for resistance training"
+  },
+  "current_plan": {
+    "message": "Current Plan"
+  },
+  "custom_model": {
+    "message": "Custom Model"
+  },
+  "custom_model_placeholder": {
+    "message": "Please enter a model name"
+  },
+  "customize_prompt": {
+    "message": "Customize Prompt for Summary"
+  },
+  "dark": {
+    "message": "Dark"
+  },
+  "data_error": {
+    "message": "Data Error"
+  },
+  "deep_notice": {
+    "message": "Please enter your DeepL Auth Key."
+  },
+  "deep_search": {
+    "message": "AI Search"
+  },
+  "deep_search_step_answer": {
+    "message": "Answering the question."
+  },
+  "deep_search_step_matchUrl": {
+    "message": "Finding matched results."
+  },
+  "deep_search_step_matchUrlEn": {
+    "message": "Finding matched results."
+  },
+  "deep_search_step_pageContent": {
+    "message": "Parsing and analyzing and selected contents."
+  },
+  "deep_search_step_rewrite": {
+    "message": "Understanding the question."
+  },
+  "deep_search_step_search": {
+    "message": "Searching the internet."
+  },
+  "deep_search_step_translate": {
+    "message": "Revising the question."
+  },
+  "deep_translate_tip": {
+    "message": "DeepL Translate"
+  },
+  "defeating_boss": {
+    "message": "Defeating Zelda's Boss"
+  },
+  "defeating_boss_directions": {
+    "message": "Breath of the Wild Tips"
+  },
+  "delete": {
+    "message": "Delete"
+  },
+  "differenceTable_title": {
+    "message": "Difference Between YoutuLong & ChatGPT"
+  },
+  "differenceTable_title_tip": {
+    "message": "(Compared to the constrained ChatGPT, YoutuLong delivers superior services; the comparison is based on ChatGPT's default model, GPT-3.5/4K tokens.)"
+  },
+  "disable_global_search_enable_tip": {
+    "message": "*You can enable it again from the Options"
+  },
+  "disable_global_search_global": {
+    "message": "Disable permanently"
+  },
+  "disable_global_search_temporary": {
+    "message": "Disable until next visit"
+  },
+  "disable_global_search_title": {
+    "message": "Are you sure you want to disable Global Search?"
+  },
+  "disable_icon": {
+    "message": "Disable YoutuLong Icon \n"
+  },
+  "disable_pop_tip": {
+    "message": "Do you really want to disable Pop-up summary?"
+  },
+  "disable_popup_summary": {
+    "message": "Don't display icon or pop-up."
+  },
+  "discover_news_highlights": {
+    "message": "Explore the news highlights!"
+  },
+  "download": {
+    "message": "Download"
+  },
+  "enable_disable_glarity": {
+    "message": "Enable/Disable YoutuLong"
+  },
+  "enable_disable_tip": {
+    "message": "You can enable/disable the YoutuLong Summary on the following website."
+  },
+  "enter_azure_endpoint": {
+    "message": "Please enter your Azure Endpoint"
+  },
+  "enter_azure_key": {
+    "message": "Please enter your Azure API Key"
+  },
+  "enter_azure_name": {
+    "message": "Please enter your Azure Deployment Name"
+  },
+  "enter_claude_key": {
+    "message": "Please enter your Claude API Key"
+  },
+  "enter_openai_key_toast": {
+    "message": "Please enter your OpenAI API Key"
+  },
+  "error_bing_title": {
+    "message": "Microsoft Translate service not responding"
+  },
+  "error_chatgpt_429_desc": {
+    "message": "Google Translate is stepping in for the moment. We'll switch back automatically once available"
+  },
+  "error_chatgpt_429_title": {
+    "message": "ChatGPT service is temporarily unavailable"
+  },
+  "error_glarity_normal_tip": {
+    "message": "👩‍💼 Need assistance? Feel free to reach out to our customer service at  anytime."
+  },
+  "error_google_title": {
+    "message": "Google Translate service not responding"
+  },
+  "error_guide_to_bing_mode": {
+    "message": "👉 Change the translation engine to Microsoft Translate service"
+  },
+  "error_guide_to_chatgpt_mode": {
+    "message": "👉 Switch to ChatGPT mode for free and continue use"
+  },
+  "error_guide_to_glarity_mode": {
+    "message": "👉 Try another configured model in <a id='glarity-error-guide-to-options'>settings</a>"
+  },
+  "error_guide_to_google_mode": {
+    "message": "👉 Change the translation engine to Google Translate service"
+  },
+  "error_guide_to_llm_mode": {
+    "message": "👉 Change the translation engine to LLM service"
+  },
+  "error_persists": {
+    "message": "If this problem persists,"
+  },
+  "example_prompts": {
+    "message": "Example Prompts:"
+  },
+  "explain": {
+    "message": "Explain"
+  },
+  "explain_formula": {
+    "message": "Explain this formula"
+  },
+  "explain_terminology": {
+    "message": "Explain terminology"
+  },
+  "extract_gist": {
+    "message": "Extract the gist of the above."
+  },
+  "extract_text_image": {
+    "message": "Extract text from this image"
+  },
+  "failed_fetch_tip": {
+    "message": "Connection to the AI service failed. Please check your network and try again"
+  },
+  "faq_about": {
+    "message": "Ask about current Video"
+  },
+  "faq_trigger_mode": {
+    "message": "FAQ Trigger Mode"
+  },
+  "faq_trigger_mode_always": {
+    "message": "After summarizing the highlights, continue to generate FAQs."
+  },
+  "faq_trigger_mode_manually": {
+    "message": "Generate when the FAQ module is clicked."
+  },
+  "faster_and_more": {
+    "message": "Faster and more stable"
+  },
+  "feedback": {
+    "message": "Feedback"
+  },
+  "fell_text": {
+    "message": " Feel like you're running low?"
+  },
+  "felo_ai_search_title": {
+    "message": "YoutuLong Search"
+  },
+  "felo_it": {
+    "message": "Search It"
+  },
+  "felo_it_disable": {
+    "message": "Don’t show the Search it button on the search page"
+  },
+  "felo_it_enable": {
+    "message": "Always show the Search it button on the search page"
+  },
+  "felo_it_secondary": {
+    "message": "Do not display the Search it button on these sites (one URL per line). e.g., yahoo.com"
+  },
+  "felo_it_sites": {
+    "message": "Disable the Search it button for these sites"
+  },
+  "felo_it_text": {
+    "message": "You can turn the Search it button on or off at the website below."
+  },
+  "felo_it_title": {
+    "message": "Enable/Disable the Search it Button"
+  },
+  "find_create_gemini_key": {
+    "message": "You can find or create your Google Gemini API key here"
+  },
+  "find_create_openai_key": {
+    "message": "You can find or create your API key here"
+  },
+  "follow_us": {
+    "message": "Follow us on X"
+  },
+  "free_queries": {
+    "message": "$count$ Free Queries",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "free_quota_exhausted": {
+    "message": "The free quota is all used up"
+  },
+  "free_trial": {
+    "message": "Free trial"
+  },
+  "free_user_token": {
+    "message": "Free $size$K tokens daily",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "full_page_chat": {
+    "message": "Full Page Chat"
+  },
+  "gemini_use_desc": {
+    "message": "Google's DeepMind Gemini API is specifically designed for multimodality."
+  },
+  "generate": {
+    "message": "Generate"
+  },
+  "generate_summary_text": {
+    "message": "Tip: Change auto-summary in <a id='glarity-error-guide-to-options'>settings</a>."
+  },
+  "generating": {
+    "message": "Generating..."
+  },
+  "get_gpt4_tip": {
+    "message": "Get smarter answers from GPT-4 "
+  },
+  "get_in_chatgpt": {
+    "message": "Generate it on ChatGPT"
+  },
+  "get_plan_get_more": {
+    "message": "Review Provider Options"
+  },
+  "get_plan_modal_list_title": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "get_plan_modal_text": {
+    "message": "Provider Options"
+  },
+  "get_plan_modal_tip": {
+    "message": "Open Settings"
+  },
+  "get_plan_modal_title": {
+    "message": "Provider Limit Reached"
+  },
+  "get_unlimited_plan": {
+    "message": "Review Provider Options"
+  },
+  "glarity_not_use_desc": {
+    "message": "YoutuLong uses your configured AI providers for summaries, Q&A, and subtitle translation. Manage providers and API keys in settings.",
+    "placeholders": {
+      "link": {
+        "content": "$3",
+        "example": "#"
+      },
+      "plan": {
+        "content": "$2",
+        "example": "provider"
+      },
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "glarity_not_use_desc_day": {
+    "message": "YoutuLong uses your configured AI providers for summaries, Q&A, and subtitle translation. Manage providers and API keys in settings.",
+    "placeholders": {
+      "link": {
+        "content": "$3",
+        "example": "#"
+      },
+      "plan": {
+        "content": "$2",
+        "example": "provider"
+      },
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "glarity_unlimited_words": {
+    "message": "Unlimited Tokens"
+  },
+  "glarity_use_desc": {
+    "message": "YoutuLong API mode employs multiple AI-models to offer you superior AI-assisted services."
+  },
+  "glarity_words_size": {
+    "message": "$size$ k tokens available",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "glartiy_trial": {
+    "message": "Provider Settings"
+  },
+  "global_search_header_search_language": {
+    "message": "Search Languages"
+  },
+  "global_search_header_search_language_detect": {
+    "message": "Detect Languages"
+  },
+  "global_search_new_title": {
+    "message": "Explore answers in English"
+  },
+  "global_search_title": {
+    "message": "YoutuLong Global Search for: $keyword$",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "关键字"
+      }
+    }
+  },
+  "global_search_translated": {
+    "message": "$keyword$ in English...",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "keyword"
+      }
+    }
+  },
+  "go_plus": {
+    "message": "Open Settings"
+  },
+  "google_search": {
+    "message": "Google Search"
+  },
+  "google_translate_tip": {
+    "message": "Google Translate"
+  },
+  "goto_chatgpt": {
+    "message": "Go to $ai$",
+    "placeholders": {
+      "ai": {
+        "content": "$1",
+        "example": "ChatGPT"
+      }
+    }
+  },
+  "goto_options": {
+    "message": "Go to edit options"
+  },
+  "gpt3_5tip": {
+    "message": "GPT-3.5 is unlimited for Free and Plus users."
+  },
+  "gpt4_count": {
+    "message": "GPT-4 Usage: $count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "gpt4_queries": {
+    "message": "$balance$ / $total$ queries GPT-4",
+    "placeholders": {
+      "balance": {
+        "content": "$1",
+        "example": "0"
+      },
+      "total": {
+        "content": "$2",
+        "example": "0"
+      }
+    }
+  },
+  "gpt4_tip": {
+    "message": "GPT-4 is for Plus users and has a very limited quota."
+  },
+  "gpt_401": {
+    "message": "Failed to load response, please check the API key."
+  },
+  "gpt_model_tip": {
+    "message": "By choosing GPT-4, you'll switch to the YoutuLong  AI service for your data requests"
+  },
+  "gpt_reading": {
+    "message": "GPT Reading"
+  },
+  "grab_size": {
+    "message": "Grab $size$% off now",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "guide_desc": {
+    "message": "Enjoy the efficient reading of the YoutuLong Summary~"
+  },
+  "guide_title": {
+    "message": "Welcome to YoutuLong"
+  },
+  "guide_to_glarity_mode": {
+    "message": "If this persists, try another configured model in <a id='glarity-error-guide-to-options'>settings</a>."
+  },
+  "hasLogin_isFree_text": {
+    "message": "Configure an AI provider or API key in settings to continue."
+  },
+  "hasLogin_isFree_title": {
+    "message": "Your free plan usage has been used up"
+  },
+  "hasLogin_noFree_day_text": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "hasLogin_noFree_day_title": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "hasLogin_noFree_text": {
+    "message": "Configure an AI provider or API key in settings to continue."
+  },
+  "hasLogin_noFree_title": {
+    "message": "Your plan's usage has been fully used up"
+  },
+  "have_azure_key": {
+    "message": "For developers with Azure API key"
+  },
+  "have_chatgpt_account": {
+    "message": "When you have a ChatGPT account"
+  },
+  "have_claude_web_account": {
+    "message": "When you have a Claude account"
+  },
+  "have_glarity": {
+    "message": "Recommended for All Users"
+  },
+  "have_openai_key": {
+    "message": "For developers with API key. Support for custom keys from any AI vendor"
+  },
+  "here": {
+    "message": "Here"
+  },
+  "hide_global_search_header": {
+    "message": "Hidden Translations"
+  },
+  "how_to_use": {
+    "message": "Connect AI to start summaries"
+  },
+  "i_ready": {
+    "message": "I am Ready!"
+  },
+  "icon_tooltip_summarize": {
+    "message": "Summarize"
+  },
+  "icon_tooltip_translate": {
+    "message": "Translate"
+  },
+  "icon_tooltip_translate_cancel": {
+    "message": "Cancel Translation"
+  },
+  "img_limit_size": {
+    "message": "File size exceeds the $size$MB limit. Please choose a smaller file.",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "img_modal_error_button": {
+    "message": "Get answers from YoutuLong GPT-4"
+  },
+  "img_modal_error_text": {
+    "message": "Your ChatGPT can't chat with images yet."
+  },
+  "important": {
+    "message": "Important"
+  },
+  "insert": {
+    "message": "Insert"
+  },
+  "is_login_expires_text": {
+    "message": "Configure an AI provider or API key in settings to continue."
+  },
+  "is_login_expires_tip": {
+    "message": "<a id='glarity-error-guide-to-options'>Open settings to choose another provider or API key.</a>"
+  },
+  "keep_this_tip": {
+    "message": "Keep this tab to make ChatGPT more stable."
+  },
+  "keywords_not_null": {
+    "message": "Keywords cannot be empty"
+  },
+  "language": {
+    "message": "Language"
+  },
+  "language_tip": {
+    "message": "For AI responses, the default language is set to 'Simplified Chinese'."
+  },
+  "launch_the_sidebar": {
+    "message": "Activate the sidebar"
+  },
+  "light": {
+    "message": "Light"
+  },
+  "like": {
+    "message": "Rate us 5-stars"
+  },
+  "limited_agent": {
+    "message": "Limited suite of agents available"
+  },
+  "limited_duration": {
+    "message": "Limited to 4k tokens (about 30 minutes)"
+  },
+  "limited_email_summary": {
+    "message": "Adheres to ChatGPT policy"
+  },
+  "limited_pdf_summary": {
+    "message": "Supports PDFs up to 4 pages"
+  },
+  "limited_qa_summary": {
+    "message": "Supports only questions up to 4K tokens"
+  },
+  "limited_search_summary": {
+    "message": "Supports only 4K token data"
+  },
+  "limited_side_summary": {
+    "message": "Supports only a single translation stream"
+  },
+  "limited_summary": {
+    "message": "Supports only summary up to 4K tokens"
+  },
+  "limited_time_discount": {
+    "message": "Limited Time Offer"
+  },
+  "llm_translate_tip": {
+    "message": "AI LLM engine"
+  },
+  "loading": {
+    "message": "Loading"
+  },
+  "log_out": {
+    "message": "Sign Out"
+  },
+  "login": {
+    "message": "Sign In"
+  },
+  "login_chatGpt_tip": {
+    "message": "Login to the ChatGPT web application to use the YoutuLong Summary."
+  },
+  "login_chatgpt_and_refresh_page": {
+    "message": "Please login to $ai$ and refresh this page",
+    "placeholders": {
+      "ai": {
+        "content": "$1",
+        "example": "ChatGPT"
+      }
+    }
+  },
+  "login_tip": {
+    "message": "Please login and pass Cloudflare check at {{site}}"
+  },
+  "lone_text_tip": {
+    "message": "Switch to 'YoutuLong' mode for enhanced summaries powered by advanced AI."
+  },
+  "long_content": {
+    "message": "Long Page"
+  },
+  "mail_ideas_of_reply": {
+    "message": "Ideas for reply"
+  },
+  "mail_reply": {
+    "message": "Quick Email Reply"
+  },
+  "mail_reply_button": {
+    "message": "Email Quick Reply"
+  },
+  "mail_reply_button_display": {
+    "message": "Display the 'Quick Reply' button on your email page (Support for Gmail and Zoho mail)"
+  },
+  "mail_reply_button_none": {
+    "message": "Don't show the 'Quick Reply' button on your email page"
+  },
+  "mail_reply_button_tip": {
+    "message": "When you visit your email page:"
+  },
+  "mail_reply_language": {
+    "message": "Quick Email Reply Language"
+  },
+  "mail_reply_language_tip": {
+    "message": "These language settings are applicable to any text generated with 'Quick Reply'. The 'Auto' setting matches the language of the incoming email."
+  },
+  "mail_reply_tone": {
+    "message": "Tone for Quick Email Reply"
+  },
+  "mail_reply_tone_tip": {
+    "message": "The selected tone will influence the text generated by the 'Quick Reply' feature"
+  },
+  "mail_sender_intent": {
+    "message": "Intent of the sender"
+  },
+  "mail_textarea_tip": {
+    "message": "Please input your intended response"
+  },
+  "manually": {
+    "message": "Manually"
+  },
+  "manually_tip": {
+    "message": "When the [Generate Summary] button is manually clicked, the AI produces a summary of the content."
+  },
+  "mastering_lookup": {
+    "message": "Mastering LOOKUP"
+  },
+  "mastering_lookup_directions": {
+    "message": "Excel Function Guide"
+  },
+  "microsoft_translate_tip": {
+    "message": "Microsoft Translate"
+  },
+  "model_context_window": {
+    "message": "Model Context Window"
+  },
+  "money_month": {
+    "message": "$money$<span>/month</span>",
+    "placeholders": {
+      "money": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "more": {
+    "message": "More"
+  },
+  "more_ways": {
+    "message": "More ways+"
+  },
+  "my_account": {
+    "message": "My Account"
+  },
+  "network_timeout_tip": {
+    "message": "Connection to the AI service has timed out. Please refresh your page or restart your device."
+  },
+  "new_chat": {
+    "message": "New Chat"
+  },
+  "noLogin_text": {
+    "message": "Configure an AI provider or API key in settings to continue."
+  },
+  "noLogin_title": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "no_results": {
+    "message": "No results."
+  },
+  "no_transcription": {
+    "message": "No Transcription Available..."
+  },
+  "no_translation_error_tip": {
+    "message": "GPT did not return translation content, please try translating again"
+  },
+  "nothing_more": {
+    "message": "That's all for now, no more history beyond this point."
+  },
+  "one_click_model": {
+    "message": "1-Click Prompts Default Model"
+  },
+  "one_click_model_tip": {
+    "message": "This is the default model used by the AI after text is selected. It is recommended to keep the default setting."
+  },
+  "one_click_prompt": {
+    "message": "1-Click Prompts"
+  },
+  "one_click_prompt_add": {
+    "message": "Add new 1-Click Prompt"
+  },
+  "one_click_prompt_add_title": {
+    "message": "1-Click Prompt setting: Add new 1-Click Prompt"
+  },
+  "one_click_prompt_again": {
+    "message": "1-Click Prompt names cannot be duplicated"
+  },
+  "one_click_prompt_always": {
+    "message": " Always display the 1-Click Prompts icon when you select text"
+  },
+  "one_click_prompt_delete_tip": {
+    "message": "This is the last instruction, please refrain from deleting it"
+  },
+  "one_click_prompt_disable_next": {
+    "message": "Disable until the next visit"
+  },
+  "one_click_prompt_disabled_global": {
+    "message": "Disable globally"
+  },
+  "one_click_prompt_disabled_site": {
+    "message": "Disable for this site"
+  },
+  "one_click_prompt_disabled_tip": {
+    "message": "*You can re-enable this in Options"
+  },
+  "one_click_prompt_display": {
+    "message": "Don't display the 1-Click Prompts icon when you select text"
+  },
+  "one_click_prompt_edit": {
+    "message": "Edit 1-Click Prompt"
+  },
+  "one_click_prompt_example_language": {
+    "message": "If the prompt does not contain the variable, it will default to AI's free expression of language."
+  },
+  "one_click_prompt_example_select_text": {
+    "message": "The text you selected on the current page. If the prompt does not include this variable, the selected text will be enclosed with triple quotes and placed at the very end of the prompt."
+  },
+  "one_click_prompt_example_tip": {
+    "message": " What variables can be included in the prompt?"
+  },
+  "one_click_prompt_example_title": {
+    "message": "How to write 1-Click Prompt"
+  },
+  "one_click_prompt_explain_answer": {
+    "message": "Answer this question"
+  },
+  "one_click_prompt_explain_code": {
+    "message": "Explain code"
+  },
+  "one_click_prompt_explain_rewrite": {
+    "message": "Rewrite"
+  },
+  "one_click_prompt_icon": {
+    "message": "1-Click Prompt Icon"
+  },
+  "one_click_prompt_list": {
+    "message": "List of 1-Click Prompts"
+  },
+  "one_click_prompt_list_tip": {
+    "message": "Edit or pin your 1-Click Prompts"
+  },
+  "one_click_prompt_max": {
+    "message": "A maximum of 5 1-Click Prompts can be pinned"
+  },
+  "one_click_prompt_min": {
+    "message": "At least one 1-Click Prompt must be pinned"
+  },
+  "one_click_prompt_name": {
+    "message": "1-Click Prompt Name"
+  },
+  "one_click_prompt_placeholder": {
+    "message": "Paste or enter the prompt here. The template can include any number of the following variables:{{SELECTED_TEXT}} \n {{LANGUAGE}}"
+  },
+  "one_click_prompt_prompt": {
+    "message": "Prompt:"
+  },
+  "one_click_prompt_select_out": {
+    "message": "Your Submitted Text Exceeds the Limit. Please Submit a Shorter Text"
+  },
+  "one_click_prompt_tip": {
+    "message": "*The official ready-to-use special variables.You can use any or none of these ready-to-use variables in your template:"
+  },
+  "one_click_prompt_tip_name": {
+    "message": "Variables: {{SELECTED_TEXT}} ; {{LANGUAGE}}"
+  },
+  "one_click_prompt_title": {
+    "message": "1-Click Prompts icon for easy reading"
+  },
+  "one_click_prompt_title_tip": {
+    "message": "The icon appears when you select text"
+  },
+  "open_ai_tip": {
+    "message": "OpenAI official API, more stable, charge by usage"
+  },
+  "open_pdf": {
+    "message": "Open PDF"
+  },
+  "openai_advanced_settings": {
+    "message": "Advanced Configurations (Model, Temperature, and More)"
+  },
+  "openai_use_desc": {
+    "message": " The official OpenAI API is more stable and charges are based on usage. Follow the guide to get the API key."
+  },
+  "option": {
+    "message": "Options"
+  },
+  "option_general": {
+    "message": "AI Provider"
+  },
+  "option_global_search_desc": {
+    "message": "Provides English search recommendations when searching for keywords in Google"
+  },
+  "option_global_search_disable": {
+    "message": "Disable Global Search on Google"
+  },
+  "option_global_search_enable": {
+    "message": "Enable Global Search on Google"
+  },
+  "option_global_search_title": {
+    "message": "Global Search"
+  },
+  "option_subtitle_translate_auto_desc": {
+    "message": "After enabling, when the video is playing, bilingual subtitles will automatically be displayed. Otherwise, you need to click the translation button to display them"
+  },
+  "option_subtitle_translate_auto_title": {
+    "message": "Automatically enable bilingual subtitles"
+  },
+  "option_subtitle_translate_icon_show_always": {
+    "message": "Always display the bilingual subtitles icon on the page"
+  },
+  "option_subtitle_translate_icon_show_desc": {
+    "message": "Provides a shortcut for bilingual subtitles at the top right of the page, a feature currently available only on the YouTube platform."
+  },
+  "option_subtitle_translate_icon_show_never": {
+    "message": "Don't display the bilingual subtitles icon on the page"
+  },
+  "option_subtitle_translate_icon_show_title": {
+    "message": "Bilingual captions Icon"
+  },
+  "option_subtitle_translate_server_desc": {
+    "message": "Select Subtitle Translation Engine"
+  },
+  "option_subtitle_translate_server_llm_coming": {
+    "message": "[Coming soon, stay tuned!]"
+  },
+  "option_subtitle_translate_server_llm_desc": {
+    "message": "For example, ChatGPT\\OpenAI Api\\YoutuLong Mode （Should LLM be unable to offer translation services, Google Translate will serve as the backup）"
+  },
+  "option_subtitle_translate_server_llm_title": {
+    "message": "Use your default LLM engine (Smoother translations)"
+  },
+  "option_subtitle_translate_server_title": {
+    "message": "Subtitles Translation Service"
+  },
+  "option_subtitle_translate_server_youtube_desc": {
+    "message": "Subtitles translated by YouTube, with priority given to subtitles uploaded by YouTuber"
+  },
+  "option_subtitle_translate_server_youtube_title": {
+    "message": "YouTube subtitle translation engine"
+  },
+  "option_translate_black_list": {
+    "message": "Do not translate the following websites"
+  },
+  "option_translate_black_list_desc": {
+    "message": "Websites listed here will not be subjected to translation."
+  },
+  "option_translate_concurrency": {
+    "message": "Max requests per second"
+  },
+  "option_translate_context_menu": {
+    "message": "Create Right-Click Menu"
+  },
+  "option_translate_context_menu_desc": {
+    "message": "When enabled, a shortcut for translating or reverting to the original text will be added to your browser's right-click menu"
+  },
+  "option_translate_context_menu_disabled": {
+    "message": "Disable"
+  },
+  "option_translate_context_menu_enabled": {
+    "message": "Enable"
+  },
+  "option_translate_disabled_sidebyside": {
+    "message": "Disable side-by-side"
+  },
+  "option_translate_disabled_sidebyside_desc": {
+    "message": "Disable side-by-side translation"
+  },
+  "option_translate_disabled_sidebyside_subtitle": {
+    "message": "Disable side-by-side translation mode"
+  },
+  "option_translate_icon": {
+    "message": "Display Translation Icon"
+  },
+  "option_translate_icon_always_display": {
+    "message": "Always show the translation icon on the page"
+  },
+  "option_translate_icon_auto_display": {
+    "message": "Automatically display the translation icon on the page"
+  },
+  "option_translate_icon_auto_display_desc": {
+    "message": "The translation icon will automatically be displayed when the language of the current page differs from the target language."
+  },
+  "option_translate_icon_desc": {
+    "message": "Select this option to display the 'Translate' icon. On clicking it, the webpage you are currently viewing will be instantly translated"
+  },
+  "option_translate_icon_never_display": {
+    "message": "Don't display the translation icon on the page"
+  },
+  "option_translate_list_tip": {
+    "message": "There is support for domain names and wildcard entries. Please enter a domain name on each line.<br/> Examples: *.google.com, google.com/mail/*, https://www.google.com/*"
+  },
+  "option_translate_service_bing_desc": {
+    "message": "Faster and no token usage"
+  },
+  "option_translate_service_bing_title": {
+    "message": "Microsoft Translate"
+  },
+  "option_translate_service_desc": {
+    "message": "Select Translation Engine"
+  },
+  "option_translate_service_glarity_desc": {
+    "message": "The Deep Translation Engine enhances the accuracy and readability of translations (The enhancement engine relies on LLM-AI to polish and optimize translations, please ensure the AI service is accessible)."
+  },
+  "option_translate_service_glarity_title": {
+    "message": "Deep Translation Enhancement Engine"
+  },
+  "option_translate_service_glarity_tooltip": {
+    "message": "Hover over the translation for Google Translate's version"
+  },
+  "option_translate_service_google_desc": {
+    "message": "Faster and no token usage"
+  },
+  "option_translate_service_google_title": {
+    "message": "Google Translate"
+  },
+  "option_translate_service_llm_desc": {
+    "message": "For example, OpenAI Api\\YoutuLong Mode (Should LLM be unable to offer translation services, Google Translate will serve as the backup)"
+  },
+  "option_translate_service_llm_title": {
+    "message": "Use your default LLM engine (Translate longer texts for better quality)"
+  },
+  "option_translate_service_prompt_custom": {
+    "message": "Customize LLM Prompts"
+  },
+  "option_translate_service_prompt_default": {
+    "message": "YoutuLong Default Prompt"
+  },
+  "option_translate_service_prompt_tip": {
+    "message": "As a user, send your conversation to OpenAI. Use {{text}} for the paragraph content,{{from}} to indicate the source language, and {{to}} for the target language. It's recommended to omit {{text}} and submit it separately."
+  },
+  "option_translate_service_system_tip": {
+    "message": "Submit the conversation to OpenAI as a system. Use {{ text }} to represent the paragraph's text content, {{ from }} for the source language, and {{ to }} for the target language."
+  },
+  "option_translate_service_system_title": {
+    "message": "System Prompt"
+  },
+  "option_translate_service_title": {
+    "message": "Translation Service"
+  },
+  "option_translate_target_language": {
+    "message": "Target Language"
+  },
+  "option_translate_target_language_desc": {
+    "message": "Translate other languages into the language you set"
+  },
+  "option_translate_target_language_same_as_glarity": {
+    "message": "Same as the YoutuLong output language"
+  },
+  "option_translate_target_language_select": {
+    "message": "Select your target language"
+  },
+  "option_translate_white_list": {
+    "message": "Always keep These Sites Translated"
+  },
+  "option_translate_white_list_desc": {
+    "message": "Translation will always be performed for the following sites"
+  },
+  "or": {
+    "message": "Or"
+  },
+  "other_value": {
+    "message": "Other Value"
+  },
+  "other_value_placeholder": {
+    "message": "Please enter the max tokens"
+  },
+  "other_value_valid": {
+    "message": "Token count must exceed 4096"
+  },
+  "pageSummaryEnable_display_tip": {
+    "message": "Don't display the sidebar icon on the page"
+  },
+  "pageSummaryEnable_tip": {
+    "message": "Always show the sidebar icon on the page"
+  },
+  "page_article": {
+    "message": "Article Summary"
+  },
+  "page_article_text": {
+    "message": "Generating Summary"
+  },
+  "page_bot_use": {
+    "message": "Summarization and related features are not supported on this page"
+  },
+  "page_comment": {
+    "message": "Page Summary"
+  },
+  "page_comment_text": {
+    "message": "Summarize Current Reviews"
+  },
+  "page_not_supported": {
+    "message": "Sorry, this page is not supported."
+  },
+  "page_summary": {
+    "message": "Page Summary"
+  },
+  "page_summary_action": {
+    "message": "Summarize Current Page"
+  },
+  "page_summary_shortcut": {
+    "message": "Page summary shortcut"
+  },
+  "page_summary_shortcut_text": {
+    "message": "Use this shortcut to instantly summarize the current page"
+  },
+  "page_summary_text": {
+    "message": "Generating Page Summary"
+  },
+  "page_video": {
+    "message": "Video Summary"
+  },
+  "page_video_text": {
+    "message": "Summarize the current video content"
+  },
+  "pdf_card_open": {
+    "message": "Launch PDF AI Viewer Mode"
+  },
+  "pdf_card_summary": {
+    "message": "Summarize the PDF"
+  },
+  "pdf_card_tip": {
+    "message": " YoutuLong PDF AI Viewer enables you to select any text in PDF files and chat with the PDF file"
+  },
+  "pdf_card_title": {
+    "message": "PDF AI viewer"
+  },
+  "pdf_card_translate": {
+    "message": "Translate the PDF"
+  },
+  "plan_all_planText": {
+    "message": "Unlimited use of 12 models"
+  },
+  "plan_basic_planText": {
+    "message": "GPT Reading: $size$K tokens/ Month",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "plan_plus": {
+    "message": "Advanced Settings"
+  },
+  "plan_plus_planText0": {
+    "message": "GPT reading: Unlimited Tokens"
+  },
+  "plan_plus_planText2": {
+    "message": "Provider Settings"
+  },
+  "plan_plus_tip": {
+    "message": "For Professionals"
+  },
+  "plan_pro": {
+    "message": "Local API"
+  },
+  "plan_pro_funcList0": {
+    "message": "Smart Search"
+  },
+  "plan_pro_funcList1": {
+    "message": "Search Summary"
+  },
+  "plan_pro_funcList2": {
+    "message": "YouTube Summary"
+  },
+  "plan_pro_funcList3": {
+    "message": "PDF Summary"
+  },
+  "plan_pro_funcList4": {
+    "message": "Key Moments"
+  },
+  "plan_pro_funcList5": {
+    "message": "Ask with your configured provider"
+  },
+  "plan_pro_planText0": {
+    "message": "GPT Reading: $size$K tokens/ Month",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "plan_pro_planText1": {
+    "message": "Fast Customer Support"
+  },
+  "plan_pro_planText2": {
+    "message": "Provider Settings"
+  },
+  "plan_pro_tip": {
+    "message": "The best plan for most"
+  },
+  "plan_tour": {
+    "message": "Plan a tour"
+  },
+  "plan_tour_directions": {
+    "message": "for architectural photography in Barcelona"
+  },
+  "plus": {
+    "message": "Advanced Settings"
+  },
+  "plus_plan": {
+    "message": "Provider Settings"
+  },
+  "pop_tip": {
+    "message": "You can turn it on in the Options Pop-up summary."
+  },
+  "popup_summary": {
+    "message": "Pop-up summary"
+  },
+  "popup_summary_tip": {
+    "message": " Display icon that I can click to show pop-up."
+  },
+  "popup_summary_title": {
+    "message": "When I select a word or phrase:"
+  },
+  "power_by_gpt4": {
+    "message": "Powered by GPT-4:"
+  },
+  "pro": {
+    "message": "Local API"
+  },
+  "q_and_a": {
+    "message": "Q&A"
+  },
+  "queries_gpt4": {
+    "message": "$count$ queries GPT-4 / Month",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "quick_reply": {
+    "message": "Quick Reply"
+  },
+  "quota_insufficiently": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "quota_insufficiently_login": {
+    "message": "Configure an AI provider or API key in settings to continue."
+  },
+  "quota_insufficiently_update": {
+    "message": "Configure an AI provider or API key in settings to continue."
+  },
+  "read": {
+    "message": "Read"
+  },
+  "read_page": {
+    "message": "Read this page"
+  },
+  "recently_used": {
+    "message": "Recently used"
+  },
+  "recommend_dish": {
+    "message": "Recommend a dish"
+  },
+  "recommend_dish_directions": {
+    "message": "to impress a date who's a picky eater"
+  },
+  "register": {
+    "message": "Create Account"
+  },
+  "reminder": {
+    "message": "Reminder"
+  },
+  "rephrase": {
+    "message": "Rephrase"
+  },
+  "reset_day": {
+    "message": "Resets in $day$ days",
+    "placeholders": {
+      "day": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "response_loading": {
+    "message": "Thinking up Replies"
+  },
+  "retry": {
+    "message": "Retry"
+  },
+  "retry_translate_tip": {
+    "message": "Retry translation for all error paragraphs"
+  },
+  "save": {
+    "message": "Save"
+  },
+  "save_to_clipboard": {
+    "message": "Save to clipboard"
+  },
+  "screenshot": {
+    "message": "Take Screenshot"
+  },
+  "screenshot_ask_ai": {
+    "message": "Screenshot & Ask AI"
+  },
+  "screenshot_shortcut": {
+    "message": "Screenshot shortcut"
+  },
+  "screenshot_tip": {
+    "message": "Screenshot & Ask AI"
+  },
+  "screenshot_tip_text": {
+    "message": "Capture the page using the shortcut key."
+  },
+  "search": {
+    "message": "Smart Search"
+  },
+  "search_disable_choose": {
+    "message": "Choose another language"
+  },
+  "search_disable_choose_discover_language": {
+    "message": "Search for $language$ videos '$keyword$'  ",
+    "placeholders": {
+      "keyword": {
+        "content": "$2",
+        "example": "keyword"
+      },
+      "language": {
+        "content": "$1",
+        "example": "English"
+      }
+    }
+  },
+  "search_disable_translated": {
+    "message": "Page translated by YoutuLong. Click the icon to revert"
+  },
+  "search_domain": {
+    "message": "Search across this domain"
+  },
+  "search_felo_it_tip": {
+    "message": "In doubt? Search it!"
+  },
+  "search_provides_disable": {
+    "message": "Disable Global Search Feature in YouTube Search"
+  },
+  "search_provides_enable": {
+    "message": "Enable Global Search Feature in YouTube Search"
+  },
+  "search_provides_quick": {
+    "message": "Provides quick search for YouTube search for videos in other languages"
+  },
+  "search_question": {
+    "message": "Question"
+  },
+  "search_result": {
+    "message": "Answer"
+  },
+  "search_summary": {
+    "message": "Search Summary"
+  },
+  "search_summary_text": {
+    "message": "Generating Search Summary"
+  },
+  "search_term_matching_analysis": {
+    "message": "Keyword Matching Analysis"
+  },
+  "search_youTube_title": {
+    "message": "YouTube Global Search"
+  },
+  "security_statement": {
+    "message": "Be assured that our product is fortified with the latest cybersecurity measures. Your safety is our top priority."
+  },
+  "select_all": {
+    "message": "Select All / Reverse"
+  },
+  "select_img": {
+    "message": "Select an image"
+  },
+  "select_img_doing": {
+    "message": "What would you like to do with the image?"
+  },
+  "select_text_doing": {
+    "message": "What would you like to do with the text?"
+  },
+  "select_text_title": {
+    "message": "Text from your selection"
+  },
+  "select_valid_model": {
+    "message": "Please select a valid model"
+  },
+  "setting_tip": {
+    "message": "Settings"
+  },
+  "settings": {
+    "message": "Settings"
+  },
+  "show_global_search_header": {
+    "message": "Show Translations"
+  },
+  "show_icon": {
+    "message": "Show YoutuLong Icon"
+  },
+  "show_icon_tip": {
+    "message": "Once hidden, the YoutuLong icon will no longer appear on the page. However, you can open the page summary by clicking on the browser extension icon."
+  },
+  "sidebar_icon": {
+    "message": "Sidebar Icon"
+  },
+  "sidebar_keyboard_shortcut": {
+    "message": "Sidebar Keyboard Shortcut"
+  },
+  "sidebar_keyboard_shortcut_subtitle": {
+    "message": "Open sidebar using keyboard shortcut."
+  },
+  "sidebar_tip": {
+    "message": "Access the sidebar through the icon located in the lower right corner of the page. You can drag to move it up and down"
+  },
+  "sign_in": {
+    "message": "Sign in"
+  },
+  "sign_in_expires": {
+    "message": "Your login has expired, please log in again"
+  },
+  "sign_in_glarity": {
+    "message": "Configure an AI provider or API key in settings to continue.",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "sign_in_now": {
+    "message": "Sign in now"
+  },
+  "sign_out": {
+    "message": "Sign Out"
+  },
+  "sign_up_tip": {
+    "message": "Save your chat history and personalize your experience."
+  },
+  "sign_up_title": {
+    "message": "Provider Settings"
+  },
+  "smart_search_placeholder": {
+    "message": "Type in what you want to search for in depth"
+  },
+  "standard": {
+    "message": "Provider Settings"
+  },
+  "start_now": {
+    "message": "Start Now"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "subscribe": {
+    "message": "Provider Settings"
+  },
+  "subscribe_pricing_tip": {
+    "message": "YoutuLong uses your configured AI providers for summaries, Q&A, and subtitle translation. Manage providers and API keys in settings.",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "suggest_some_names": {
+    "message": "Suggest some names"
+  },
+  "suggest_some_names_directions": {
+    "message": "for my cafe-by-day, bar-by-night business"
+  },
+  "summarize_above": {
+    "message": "Summarize the above content highlights."
+  },
+  "summarize_video_on_chatGPT": {
+    "message": "Summarize it on ChatGPT"
+  },
+  "summary": {
+    "message": "Summary"
+  },
+  "summary_brief": {
+    "message": "Brief Summary: Fewer tokens used, but there may be omissions in the summary."
+  },
+  "summary_full": {
+    "message": "Full content summary, but will consume more of your key quota."
+  },
+  "summary_full_title": {
+    "message": "Summary of full content"
+  },
+  "summary_support": {
+    "message": "Summary of support for Amazon products and YouTube video comments."
+  },
+  "support": {
+    "message": "Support"
+  },
+  "switch_ai_services": {
+    "message": "Switching AI services"
+  },
+  "switch_chatgpt_translation": {
+    "message": "ChatGPT does not support the AI LLM translation engine at the moment. <br />Please enable YoutuLong mode to use it"
+  },
+  "switch_chatgpt_translation__btn": {
+    "message": "Switch Now"
+  },
+  "switch_translation_disable_global": {
+    "message": "Disable globally"
+  },
+  "switch_translation_disable_next_visit": {
+    "message": "Disable until the next visit"
+  },
+  "switch_translation_disable_site": {
+    "message": "Disable for this site"
+  },
+  "switch_translation_disable_tip": {
+    "message": "You can re-enable this in the options"
+  },
+  "switch_translation_model_tip": {
+    "message": "Effective from next translation"
+  },
+  "sync_page_content": {
+    "message": "Sync Page Content"
+  },
+  "table_chatgpt": {
+    "message": "ChatGPT(Mode)"
+  },
+  "table_features": {
+    "message": "Features"
+  },
+  "table_features_agent": {
+    "message": "Agent"
+  },
+  "table_features_anyPage": {
+    "message": "AnyPage Summary"
+  },
+  "table_features_ask": {
+    "message": "Ask YouTube Video"
+  },
+  "table_features_email": {
+    "message": "Email Quick Reply"
+  },
+  "table_features_key": {
+    "message": "YouTube Video Key Moments"
+  },
+  "table_features_news": {
+    "message": "News Summary"
+  },
+  "table_features_pdf": {
+    "message": "PDF summary"
+  },
+  "table_features_qa": {
+    "message": "Q&A Enhancer"
+  },
+  "table_features_smart": {
+    "message": "Smart Search"
+  },
+  "table_features_summary": {
+    "message": "Video Summary"
+  },
+  "table_features_translation": {
+    "message": "Side-by-Side Translation"
+  },
+  "table_features_twitter": {
+    "message": "Twitter Summary"
+  },
+  "table_features_youtube": {
+    "message": "YouTube Video Summary"
+  },
+  "table_glarity": {
+    "message": "Usage Settings"
+  },
+  "table_title_website": {
+    "message": "Special Website Enhancer"
+  },
+  "table_title_widget": {
+    "message": "Widget"
+  },
+  "table_title_youtube": {
+    "message": "YouTube Video Enhancer"
+  },
+  "test_api": {
+    "message": "Test"
+  },
+  "test_key_fail": {
+    "message": "The request failed, please reconfigure the key."
+  },
+  "test_key_ok": {
+    "message": "The key is normally available."
+  },
+  "that_is_the_one": {
+    "message": "That's the one"
+  },
+  "theme": {
+    "message": "Theme"
+  },
+  "thinking": {
+    "message": "Thinking..."
+  },
+  "three_point": {
+    "message": "3 bullet points"
+  },
+  "three_ways_to_access": {
+    "message": ""
+  },
+  "tilLongPress": {
+    "message": "Long Press"
+  },
+  "tilde": {
+    "message": "Tilde Key"
+  },
+  "time_line": {
+    "message": "Timeline"
+  },
+  "timeline_loading": {
+    "message": "Loading timeline..."
+  },
+  "tips": {
+    "message": "tips"
+  },
+  "token_exceeds_limit_toast": {
+    "message": "Sorry, the Prompt is over the limit, try translating it into English and saving it or reducing the word count."
+  },
+  "tokens_size": {
+    "message": " $size$ Tokens",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "0/0"
+      }
+    }
+  },
+  "touchscreen": {
+    "message": "Touchscreen Device Option"
+  },
+  "transcript": {
+    "message": "Transcript"
+  },
+  "translate_error_tip": {
+    "message": "Translation request failed"
+  },
+  "translate_img": {
+    "message": "Translate this image"
+  },
+  "translate_improve_failed": {
+    "message": "Retry enhanced translation"
+  },
+  "translate_it": {
+    "message": "Translate It"
+  },
+  "translate_key": {
+    "message": "Quick Translation Method"
+  },
+  "translate_key_tip": {
+    "message": "⭐️ Hotkey Translation: Hover over the text with your mouse and press the designated hotkey to translate. Supports various hotkeys such as Ctrl, Alt, Shift, and the tilde key.<br/>⭐️ Mouse Translation: Trigger translation by double-clicking the mouse, long-pressing the mouse, or single-clicking the mouse wheel.<br/>⭐️ Touchscreen Translation: Supports translation with two-finger, three-finger, four-finger gestures, double-tap, or triple-tap."
+  },
+  "translate_model_tip": {
+    "message": "Translation models"
+  },
+  "translate_setting_tip": {
+    "message": "Translation settings"
+  },
+  "translate_tip": {
+    "message": "Translate"
+  },
+  "translate_tooltip_desc": {
+    "message": "Tip: The Deep Translation Enhancement Engine improved and replaced the translated content on the page."
+  },
+  "translate_tooltip_desc_failed": {
+    "message": "Enhanced translation failed."
+  },
+  "translate_tooltip_desc_loading": {
+    "message": "Enhancing your translation... Please hold on."
+  },
+  "translate_tooltip_google_failed": {
+    "message": "Oops! Google Translate hiccupped"
+  },
+  "translate_tooltip_hide": {
+    "message": "Don't show this tip again."
+  },
+  "translate_tooltip_title": {
+    "message": "Original Translation by Google:"
+  },
+  "translation": {
+    "message": "Translation"
+  },
+  "translation_languages": {
+    "message": "Translation languages"
+  },
+  "translation_line_feed": {
+    "message": "Translation line feed setting"
+  },
+  "translation_line_feed_always": {
+    "message": "Always"
+  },
+  "translation_line_feed_auto": {
+    "message": "Auto"
+  },
+  "translation_line_feed_desc": {
+    "message": "Always line feeds are used for less content and are neater."
+  },
+  "translation_placeholder": {
+    "message": "Select language"
+  },
+  "translation_style": {
+    "message": "Translation display style"
+  },
+  "translation_style_auto_highlight": {
+    "message": "Smart Highlight"
+  },
+  "translation_style_blue": {
+    "message": "Soft Blue"
+  },
+  "translation_style_bold": {
+    "message": "Bold"
+  },
+  "translation_style_dashed": {
+    "message": "Dashed"
+  },
+  "translation_style_default": {
+    "message": "No style"
+  },
+  "translation_style_desc": {
+    "message": "YoutuLong : an ChatGPT Summary extension for YouTube, Google, Twitter, and any webpage. It provides cross-language summaries to effortlessly summarize videos, searches, PDFs, emails, and webpages. It supports free side-by-side translations, email writing assistance, Web Content Q&A, and much more!"
+  },
+  "translation_style_green": {
+    "message": "Fresh Green"
+  },
+  "translation_style_highlight": {
+    "message": "Highlight"
+  },
+  "translation_style_italic": {
+    "message": "Italic"
+  },
+  "translation_style_mask": {
+    "message": "Blur Effect (Learning Mode)"
+  },
+  "translation_style_opacity": {
+    "message": "Opacity"
+  },
+  "translation_style_orange": {
+    "message": "Warm Orange"
+  },
+  "translation_style_underline": {
+    "message": "Underline"
+  },
+  "translation_style_wavy": {
+    "message": "Wavy"
+  },
+  "trigger_mode": {
+    "message": "Trigger Mode"
+  },
+  "try_llm_translate_tip": {
+    "message": "New: AI LLM engine for smoother translation"
+  },
+  "unlimited": {
+    "message": "Unlimited"
+  },
+  "unlimited_advanced_queries": {
+    "message": "Expanded Provider Access"
+  },
+  "unlimited_agent": {
+    "message": "Full suite of agents available"
+  },
+  "unlimited_amount": {
+    "message": "Unlimited Amount"
+  },
+  "unlimited_duration": {
+    "message": "Unlimited duration"
+  },
+  "unlimited_email_summary": {
+    "message": "Ensures full privacy protection"
+  },
+  "unlimited_pdf_summary": {
+    "message": "Supports PDFs of approx. 300 pages"
+  },
+  "unlimited_qa_summary": {
+    "message": "No length limit on questions"
+  },
+  "unlimited_queries_gpt4": {
+    "message": "Unlimited queries GPT-4"
+  },
+  "unlimited_search_summary": {
+    "message": "Extensive source search"
+  },
+  "unlimited_side_summary": {
+    "message": "Supports up to 10x parallel translations per second"
+  },
+  "unlimited_summary": {
+    "message": "Summary of full length *"
+  },
+  "upgrade_now": {
+    "message": "Open Settings"
+  },
+  "usage": {
+    "message": "Remainder/Total Quantity:"
+  },
+  "usage_reached": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "usage_used": {
+    "message": "The current AI provider usage limit has been reached. Configure another provider or API key in settings to continue."
+  },
+  "use_best_model": {
+    "message": "Activate the Better Model for This Session"
+  },
+  "use_default": {
+    "message": "Use default"
+  },
+  "use_openai_enhanced": {
+    "message": "Using the OpenAI API key for an better experience"
+  },
+  "use_openai_tip": {
+    "message": "Note: Using the OpenAI API key pattern will give you more accurate answers."
+  },
+  "use_page_chat": {
+    "message": "Chat with Current Page"
+  },
+  "view_billing": {
+    "message": "View billing details"
+  },
+  "web_search_result": {
+    "message": "Web Search Results"
+  },
+  "welcom_happy": {
+    "message": "Happy to have you onboard! "
+  },
+  "welcom_text": {
+    "message": "Explore the world with YoutuLong's summaries and translations. Your Trusted Reading & Writing Assistant. Click the button to start experimenting."
+  },
+  "welcom_title": {
+    "message": "👋 Welcome to YoutuLong!"
+  },
+  "what_above": {
+    "message": "What's key takeaways from the above?"
+  },
+  "what_squqre": {
+    "message": "What is the square root of 144"
+  },
+  "what_squqre_directions": {
+    "message": "Solve this math problem"
+  },
+  "whitelist_sites": {
+    "message": "Whitelist Sites"
+  },
+  "whitelist_sites_tip": {
+    "message": "Only display the YoutuLong icon on these sites (one URL per line)."
+  },
+  "write_message": {
+    "message": "Write a message"
+  },
+  "write_message_directions": {
+    "message": "that goes with a kitten gif for a friend on a rough day"
+  },
+  "write_python_script": {
+    "message": "Write a Python script"
+  },
+  "write_python_script_directions": {
+    "message": "to automate sending daily email reports"
+  },
+  "write_thank_note": {
+    "message": "Write a thank-you note"
+  },
+  "write_thank_note_directions": {
+    "message": "to a guest speaker for my class"
+  },
+  "youtube_auto_copy": {
+    "message": "Youtube Auto Copy"
+  },
+  "youtube_auto_copy_always": {
+    "message": "After enabling, the summary content will always be copied to the clipboard after each YouTube summary."
+  },
+  "youtube_auto_copy_manually": {
+    "message": "After disabling, the summary content will need to be manually copied to the clipboard after each YouTube summary."
+  },
+  "youtube_auto_copy_tip": {
+    "message": "After enabling auto copy for YouTube summaries, the summary content will be copied to the clipboard after each YouTube summary."
+  },
+  "youtube_search_disable": {
+    "message": "Turn off this feature"
+  },
+  "youtube_subtitle_429": {
+    "message": "Too many attempts. Please try again later."
+  },
+  "youtube_subtitle_server_error": {
+    "message": "$provider$ is temporarily unavailable, you can try changing the translation service",
+    "placeholders": {
+      "provider": {
+        "content": "$1",
+        "example": "Google"
+      }
+    }
+  },
+  "youtube_video": {
+    "message": "YouTube Video"
+  },
+  "option_nav_qa_prompts": {
+    "message": "Q-A",
+    "description": "Options sidebar navigation label for Q-A page"
+  },
+  "option_nav_backup_migrate": {
+    "message": "Backup",
+    "description": "Options sidebar navigation label for backup and migrate page"
+  }
+}

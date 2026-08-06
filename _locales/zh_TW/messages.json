@@ -1,0 +1,2432 @@
+{
+  "Add": {
+    "message": "添加"
+  },
+  "Auto": {
+    "message": "自動"
+  },
+  "Blog_Post": {
+    "message": "部落客文章"
+  },
+  "Change_tone_to": {
+    "message": "把語氣改成..."
+  },
+  "Chat": {
+    "message": "聊天"
+  },
+  "Chat_Page": {
+    "message": "閱讀此頁面"
+  },
+  "Compose": {
+    "message": "撰寫"
+  },
+  "Compose_input_placeholder": {
+    "message": "詳細描述您想要修改的內容"
+  },
+  "Compose_input_placeholder_write": {
+    "message": "告訴AI寫什麼"
+  },
+  "Compose_more_parameters": {
+    "message": "更多參數"
+  },
+  "Compose_welcome_subtitle": {
+    "message": "描述您想寫的內容，AI將為您生成草稿"
+  },
+  "Compose_welcome_title": {
+    "message": "YoutuLong Copilot生成草稿"
+  },
+  "Direct": {
+    "message": "直接的"
+  },
+  "DoubleClick": {
+    "message": "滑鼠雙擊"
+  },
+  "DoubleClickScree": {
+    "message": "雙擊翻譯"
+  },
+  "Email": {
+    "message": "電子郵件"
+  },
+  "Engaging": {
+    "message": "吸引人的"
+  },
+  "Formal": {
+    "message": "正式"
+  },
+  "Format": {
+    "message": "格式"
+  },
+  "FourFinger": {
+    "message": "四指翻譯"
+  },
+  "Friendly": {
+    "message": "😊 友善"
+  },
+  "Funny": {
+    "message": "😀 有趣"
+  },
+  "GPT_4": {
+    "message": "GPT-4"
+  },
+  "Glarity_on_Gmail": {
+    "message": "查看Gmail摘要指南"
+  },
+  "Glarity_on_Twitter": {
+    "message": "体驗Twitter摘要"
+  },
+  "Google_Summarizer": {
+    "message": "体驗Google搜尋摘要"
+  },
+  "Length": {
+    "message": "長度"
+  },
+  "Line_Voom": {
+    "message": "Line Voom"
+  },
+  "Long": {
+    "message": "較長"
+  },
+  "Make_Longer": {
+    "message": "使其更長"
+  },
+  "Make_Shorter": {
+    "message": "使其更短"
+  },
+  "Medium": {
+    "message": "適中"
+  },
+  "MiddleClick": {
+    "message": "滑鼠滾輪單擊"
+  },
+  "Natural": {
+    "message": "自然"
+  },
+  "News": {
+    "message": "新聞"
+  },
+  "PDF_Summarizer": {
+    "message": "查看PDF摘要指南"
+  },
+  "Paragraph": {
+    "message": "段落"
+  },
+  "Personable": {
+    "message": "親切"
+  },
+  "Professional": {
+    "message": "🧐 專業"
+  },
+  "Quote_Page": {
+    "message": "引用這頁"
+  },
+  "Quote_Page_Tip": {
+    "message": "啟用後，您可以在寫作時引入當前頁面的內容作為參考"
+  },
+  "Review_suggested": {
+    "message": "檢視草稿"
+  },
+  "Short": {
+    "message": "較短"
+  },
+  "Tell_AI_to": {
+    "message": "需要AI..."
+  },
+  "ThreeFinger": {
+    "message": "三指翻譯"
+  },
+  "Tone": {
+    "message": "語氣"
+  },
+  "Tone_Auto": {
+    "message": "🤔 自動"
+  },
+  "Tone_Formal": {
+    "message": "🙂 正式"
+  },
+  "Translate_Page_by_Glarity_AI": {
+    "message": "查看翻譯指南"
+  },
+  "TripleClickScree": {
+    "message": "三擊翻譯"
+  },
+  "Try_again": {
+    "message": "重新生成"
+  },
+  "Twitter": {
+    "message": "Twitter"
+  },
+  "TwoFinger": {
+    "message": "雙指翻譯"
+  },
+  "WebChat_by_Glarity_AI": {
+    "message": "與網頁聊天"
+  },
+  "Youtube_Summarizer": {
+    "message": "体驗YouTube摘要"
+  },
+  "advanced": {
+    "message": "Provider 請求"
+  },
+  "advanced_queries": {
+    "message": "Provider 請求"
+  },
+  "advanced_queries_size": {
+    "message": "$balance$ / $total$ Provider 請求",
+    "placeholders": {
+      "balance": {
+        "content": "$1",
+        "example": "0"
+      },
+      "total": {
+        "content": "$2",
+        "example": "0"
+      }
+    }
+  },
+  "advanced_search": {
+    "message": "進階搜尋"
+  },
+  "advanced_search_switch_tip": {
+    "message": "暫不支援ChatGPT。請切換到其他模式。"
+  },
+  "advanced_search_tip": {
+    "message": "探索深度且精確的答案"
+  },
+  "aiAskYoutubeTip": {
+    "message": "正在預測您感興趣的問題"
+  },
+  "ai_chapter": {
+    "message": "關鍵時刻"
+  },
+  "ai_chapter_lone_text_tip": {
+    "message": "切換到'YoutuLong'模式，獲得更多關鍵時刻"
+  },
+  "ai_not_responding": {
+    "message": "AI無響應"
+  },
+  "ai_search_option_quality": {
+    "message": "深度"
+  },
+  "ai_search_option_quality_desc": {
+    "message": "更長的答案，更多參考資料。"
+  },
+  "ai_search_option_speed": {
+    "message": "極速"
+  },
+  "ai_search_option_speed_desc": {
+    "message": "極速模式，即時獲取簡潔內容。"
+  },
+  "ai_search_placeholder": {
+    "message": "輸入您想搜尋的內容"
+  },
+  "ai_search_submit": {
+    "message": "AI 搜尋"
+  },
+  "ai_search_subtitle": {
+    "message": "零廣告，零搜尋數據收集，純淨結果"
+  },
+  "ai_search_suggest_title": {
+    "message": "嘗試搜尋"
+  },
+  "ai_search_title": {
+    "message": "YoutuLong AI 搜尋"
+  },
+  "aiprovider": {
+    "message": "AI提供商"
+  },
+  "always": {
+    "message": "總是"
+  },
+  "always_tip": {
+    "message": "AI會自動為搜尋結果或YouTube影片生成摘要"
+  },
+  "answer_questions": {
+    "message": "回答問題"
+  },
+  "answer_questions_picture": {
+    "message": "解答圖片中的問題"
+  },
+  "api_host": {
+    "message": "API 端點"
+  },
+  "api_key": {
+    "message": "API 金鑰"
+  },
+  "appDesc": {
+    "message": "它是一款 AI 影片摘要與問答助手，支援 YouTube 影片摘要、問答和字幕翻譯。"
+  },
+  "appName": {
+    "message": "YoutuLong"
+  },
+  "ask": {
+    "message": "詢問"
+  },
+  "ask_ai": {
+    "message": "點擊這裡隨意提問"
+  },
+  "ask_ai_text": {
+    "message": "詢問AI"
+  },
+  "ask_anything": {
+    "message": "詢問我任何問題"
+  },
+  "ask_chatGPT": {
+    "message": "一鍵產生摘要"
+  },
+  "ask_docment_placeholder": {
+    "message": "向YoutuLong提出您的問題"
+  },
+  "ask_page_placeholder": {
+    "message": "向YoutuLong提出您的問題"
+  },
+  "ask_video_placeholder": {
+    "message": "Ask anything"
+  },
+  "ask_video_text": {
+    "message": "詢問關於這個影片"
+  },
+  "asking_tip": {
+    "message": "YoutuLong正在生成與關鍵字相關的問題"
+  },
+  "auto": {
+    "message": "自動"
+  },
+  "azure_use_desc": {
+    "message": "利用Azure OpenAI服務的研發工程師可以獲得更穩定的服務。"
+  },
+  "back": {
+    "message": "後退"
+  },
+  "balance_total": {
+    "message": "剩餘/總次數"
+  },
+  "basic": {
+    "message": "Basic"
+  },
+  "beta": {
+    "message": "測試版"
+  },
+  "bilingual_control_menu_hide": {
+    "message": "隱藏此快捷方式"
+  },
+  "bilingual_control_menu_item_disable": {
+    "message": "禁用自動雙語"
+  },
+  "bilingual_control_menu_item_enable": {
+    "message": "啟用雙語"
+  },
+  "bilingual_control_menu_subtitle": {
+    "message": "雙語"
+  },
+  "bilingual_control_menu_title": {
+    "message": "雙語"
+  },
+  "bilingual_loading": {
+    "message": "正在載入……"
+  },
+  "bilingual_tip": {
+    "message": "啟用雙語字幕"
+  },
+  "billed_annually": {
+    "message": "年繳"
+  },
+  "billing_basic": {
+    "message": "Provider 設定"
+  },
+  "billing_hot": {
+    "message": "🔥 熱門"
+  },
+  "blacklist_sites": {
+    "message": "黑名單網站"
+  },
+  "blacklist_sites_tip": {
+    "message": "在這些網站上不顯示YoutuLong圖示（每行一個URL）。"
+  },
+  "brainstorm_content_ideas": {
+    "message": "集思廣益內容點子"
+  },
+  "brainstorm_content_ideas_directions": {
+    "message": "為我關於都市設計的新播客"
+  },
+  "browser_limit_text": {
+    "message": "由於瀏覽器限制，本頁面無法使用 AI 聊天。請嘗試其他頁面"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "change_model": {
+    "message": "切換模型"
+  },
+  "change_openai_api": {
+    "message": "如果這種情況持續發生，請將AI提供商更改為擴展選項中的OpenAl API。"
+  },
+  "change_shortcut_setting": {
+    "message": "修改快速鍵設定"
+  },
+  "changes_saved": {
+    "message": "更改已保存"
+  },
+  "chat_gpt4_exhausted": {
+    "message": "您的GPT4額度已耗盡。目前使用GPT3.5進行回應"
+  },
+  "chat_history": {
+    "message": "歷史記錄"
+  },
+  "chat_image_with_ai": {
+    "message": "與AI聊聊此圖像"
+  },
+  "chat_input_placeholder": {
+    "message": "我能幫您做些什麼？"
+  },
+  "chat_placeholder": {
+    "message": "詢問當前頁面"
+  },
+  "chat_quota_used_up_free_plan": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "chat_quota_used_up_limited_plan": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "chat_quota_used_up_not_login": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "chat_tip": {
+    "message": "註：詢問功能可能會消耗較多Key額度~"
+  },
+  "chat_with_ai": {
+    "message": "與AI機器人聊天"
+  },
+  "chat_with_ai_title": {
+    "message": "與智慧機器人聊天"
+  },
+  "chatgpt_auto_desc": {
+    "message": "使用適當的模型"
+  },
+  "chatgpt_default_desc": {
+    "message": "對於免費用戶和Plus用戶，默認是無限制的。"
+  },
+  "chatgpt_default_model": {
+    "message": "默認"
+  },
+  "chatgpt_gpt4_desc": {
+    "message": "GPT-4適用於Plus用戶，並且有非常有限的配額。"
+  },
+  "chatgpt_gpt4_model": {
+    "message": "GPT-4"
+  },
+  "chatgpt_gpt4o_desc": {
+    "message": "瀏覽、進階數據分析和DALL-E"
+  },
+  "chatgpt_not_support_tranlation_tip": {
+    "message": "由於並發能力較弱，ChatGPT網路應用模式無法支援此翻譯引擎。請選用其他翻譯引擎，或切換至其他 AI 提供商。"
+  },
+  "chatgpt_plugin": {
+    "message": "ChatGPT 插件"
+  },
+  "chatgpt_use_desc": {
+    "message": "你必須保持登錄到ChatGPT帳戶的網站上。由於OpenAI的限制，無論是Plus用戶還是免費用戶，穩定性可能會不一致。這對於ChatGPT Plus用戶是推薦的。"
+  },
+  "check_it_out": {
+    "message": "去瞧瞧"
+  },
+  "claude": {
+    "message": "Claude"
+  },
+  "claude_web_use_desc": {
+    "message": "Claude 是一款強大的AI模型，擅長解析和理解大量文件。您可以在$link$註冊帳號。",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "<a href='https://claude.ai' target='_blank' rel='noopener noreferrer'>claude.ai</a>"
+      }
+    }
+  },
+  "clickClose": {
+    "message": "點擊以收起"
+  },
+  "clickOpen": {
+    "message": "點擊以展開"
+  },
+  "comment_summary": {
+    "message": "總結評論"
+  },
+  "comment_summary_tip": {
+    "message": "對亞馬遜產品和YouTube視頻評論的支持摘要。"
+  },
+  "confirm": {
+    "message": "確認"
+  },
+  "content": {
+    "message": "內容"
+  },
+  "context_menu_translate": {
+    "message": "翻譯網頁/顯示原文"
+  },
+  "copilot_chat_welcome_title": {
+    "message": "今天有啥可以幫忙的？"
+  },
+  "copy": {
+    "message": "複製"
+  },
+  "copy_success": {
+    "message": "複製成功"
+  },
+  "copy_success_tip": {
+    "message": "已複製到剪貼簿"
+  },
+  "count_day": {
+    "message": "$count$ /每天",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "create_ai_ask": {
+    "message": "創建相關問題"
+  },
+  "create_personal_webpage": {
+    "message": "為我建立個人網頁"
+  },
+  "create_personal_webpage_directions": {
+    "message": "在問我三個問題之後"
+  },
+  "create_qa": {
+    "message": "創建問答"
+  },
+  "create_qa_text": {
+    "message": "正在生成相關問答"
+  },
+  "create_tweet": {
+    "message": "創建推文"
+  },
+  "create_twitter": {
+    "message": "生成推特帖子"
+  },
+  "create_workout_plan": {
+    "message": "制定健身計畫"
+  },
+  "create_workout_plan_directions": {
+    "message": "針對阻力訓練"
+  },
+  "current_plan": {
+    "message": "當前套餐"
+  },
+  "custom_model": {
+    "message": "自定義模型"
+  },
+  "custom_model_placeholder": {
+    "message": "請輸入模型名稱"
+  },
+  "customize_prompt": {
+    "message": "自定義摘要指令"
+  },
+  "dark": {
+    "message": "深色"
+  },
+  "data_error": {
+    "message": "數據錯誤"
+  },
+  "deep_notice": {
+    "message": "請輸入您的 DeepL 授權金鑰。"
+  },
+  "deep_search": {
+    "message": "深度搜尋"
+  },
+  "deep_search_step_answer": {
+    "message": "正在回答問題..."
+  },
+  "deep_search_step_matchUrl": {
+    "message": "查找匹配結果中..."
+  },
+  "deep_search_step_matchUrlEn": {
+    "message": "查找匹配結果中..."
+  },
+  "deep_search_step_pageContent": {
+    "message": "解析並分析選定內容中..."
+  },
+  "deep_search_step_rewrite": {
+    "message": "理解問題中..."
+  },
+  "deep_search_step_search": {
+    "message": "正在搜尋互聯網..."
+  },
+  "deep_search_step_translate": {
+    "message": "修正問題中..."
+  },
+  "deep_translate_tip": {
+    "message": "DeepL 翻譯"
+  },
+  "defeating_boss": {
+    "message": "打敗薩爾達的Boss"
+  },
+  "defeating_boss_directions": {
+    "message": "荒野之息攻略小提示"
+  },
+  "delete": {
+    "message": "刪除"
+  },
+  "differenceTable_title": {
+    "message": "YoutuLong 和 ChatGPT 的區別"
+  },
+  "differenceTable_title_tip": {
+    "message": "（相對受限的 ChatGPT，YoutuLong 提供更高質量的服務；比較基於 ChatGPT 默認模型 GPT-3.5/4K 令牌。)"
+  },
+  "disable_global_search_enable_tip": {
+    "message": "*你可以在選項中重新啟用它"
+  },
+  "disable_global_search_global": {
+    "message": "永久禁用"
+  },
+  "disable_global_search_temporary": {
+    "message": "禁用至下次訪問"
+  },
+  "disable_global_search_title": {
+    "message": "你確定要禁用全球搜尋嗎？"
+  },
+  "disable_icon": {
+    "message": "禁用YoutuLong圖示\n"
+  },
+  "disable_pop_tip": {
+    "message": "您確定要禁用彈出摘要嗎？"
+  },
+  "disable_popup_summary": {
+    "message": "不顯示圖示或彈窗。"
+  },
+  "discover_news_highlights": {
+    "message": "發現新聞亮點"
+  },
+  "download": {
+    "message": "下載"
+  },
+  "enable_disable_glarity": {
+    "message": "啟用/禁用"
+  },
+  "enable_disable_tip": {
+    "message": "您可以在以下網站上啟用/禁用YoutuLong摘要。"
+  },
+  "enter_azure_endpoint": {
+    "message": "請輸入你的Azure終結點"
+  },
+  "enter_azure_key": {
+    "message": "請輸入你的Azure API密鑰"
+  },
+  "enter_azure_name": {
+    "message": "請輸入你的Azure部署名稱"
+  },
+  "enter_claude_key": {
+    "message": "請輸入你的Claude API密鑰"
+  },
+  "enter_openai_key_toast": {
+    "message": "請輸入你的OpenAI API密鑰"
+  },
+  "error_bing_title": {
+    "message": "微軟翻譯服務無應答"
+  },
+  "error_chatgpt_429_desc": {
+    "message": "Google翻譯接手提供翻譯服務，ChatGPT一旦恢復將自動切換"
+  },
+  "error_chatgpt_429_title": {
+    "message": "ChatGPT服務暫不可用"
+  },
+  "error_glarity_normal_tip": {
+    "message": "👩‍💼 需要協助？隨時透過聯系YoutuLong的客服"
+  },
+  "error_google_title": {
+    "message": "Google翻譯服務未回應"
+  },
+  "error_guide_to_bing_mode": {
+    "message": "👉 將翻譯引擎切換為微軟翻譯服務"
+  },
+  "error_guide_to_chatgpt_mode": {
+    "message": "👉 切換至ChatGPT模式以繼續免費使用"
+  },
+  "error_guide_to_glarity_mode": {
+    "message": "👉 可在<a id='glarity-error-guide-to-options'>設定</a>中切換其他已配置模型"
+  },
+  "error_guide_to_google_mode": {
+    "message": "👉 將翻譯引擎更改為Google翻譯服務"
+  },
+  "error_guide_to_llm_mode": {
+    "message": "👉 將翻譯引擎更換為LLM-AI服務"
+  },
+  "error_persists": {
+    "message": "若此問題持續出現，"
+  },
+  "example_prompts": {
+    "message": "示例指令："
+  },
+  "explain": {
+    "message": "解釋"
+  },
+  "explain_formula": {
+    "message": "解釋這個公式"
+  },
+  "explain_terminology": {
+    "message": "解釋術語"
+  },
+  "extract_gist": {
+    "message": "提取上述內容的要點。"
+  },
+  "extract_text_image": {
+    "message": "提取圖片中的文字"
+  },
+  "failed_fetch_tip": {
+    "message": "無法連接到AI服務。請檢查網路並重新嘗試。"
+  },
+  "faq_about": {
+    "message": "此視頻的常見問題"
+  },
+  "faq_trigger_mode": {
+    "message": "常見問題觸發模式"
+  },
+  "faq_trigger_mode_always": {
+    "message": "在總結要點後，繼續生成常見問題解答。"
+  },
+  "faq_trigger_mode_manually": {
+    "message": "點擊常見問題模組時生成。"
+  },
+  "faster_and_more": {
+    "message": "更快速、更穩定"
+  },
+  "feedback": {
+    "message": "回饋"
+  },
+  "fell_text": {
+    "message": "覺得額度不夠用？"
+  },
+  "felo_ai_search_title": {
+    "message": "YoutuLong 搜尋"
+  },
+  "felo_it": {
+    "message": "Search it"
+  },
+  "felo_it_disable": {
+    "message": "在搜尋頁面不顯示 Search it 按鈕"
+  },
+  "felo_it_enable": {
+    "message": "在搜尋頁面始終顯示 Search it 按鈕"
+  },
+  "felo_it_secondary": {
+    "message": "在這些網站不顯示 Search it 按鈕（每行一個 URL），例如：yahoo.com"
+  },
+  "felo_it_sites": {
+    "message": "在這些網站停用 Search it 按鈕"
+  },
+  "felo_it_text": {
+    "message": "您可以在以下網站啟用或停用 Search it 按鈕。"
+  },
+  "felo_it_title": {
+    "message": "啟用/停用 Search it 按鈕"
+  },
+  "find_create_gemini_key": {
+    "message": "你可以點擊這裡找到或創建你的Google Gemini API密鑰"
+  },
+  "find_create_openai_key": {
+    "message": "你可以在這裡找到或創建你的API密鑰"
+  },
+  "follow_us": {
+    "message": "關注我們的Twitter"
+  },
+  "free_queries": {
+    "message": "免費次數：$count$次",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "free_quota_exhausted": {
+    "message": "免費次數已用盡"
+  },
+  "free_trial": {
+    "message": "免費試用"
+  },
+  "free_user_token": {
+    "message": "每日免費獲得$size$K令牌",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "10"
+      }
+    }
+  },
+  "full_page_chat": {
+    "message": "全頁聊天"
+  },
+  "gemini_use_desc": {
+    "message": "Google的DeepMind Gemini API專門為多模式設計。"
+  },
+  "generate": {
+    "message": "生成"
+  },
+  "generate_summary_text": {
+    "message": "提示：在<a id='glarity-error-guide-to-options'>設定</a>中更改自動摘要。"
+  },
+  "generating": {
+    "message": "生成中..."
+  },
+  "get_gpt4_tip": {
+    "message": "用 GPT-4 產生更佳的答案"
+  },
+  "get_in_chatgpt": {
+    "message": "在 ChatGPT 上生成"
+  },
+  "get_plan_get_more": {
+    "message": "查看 Provider 選項"
+  },
+  "get_plan_modal_list_title": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "get_plan_modal_text": {
+    "message": "Provider 選項"
+  },
+  "get_plan_modal_tip": {
+    "message": "開啟設定"
+  },
+  "get_plan_modal_title": {
+    "message": "Provider 使用受限"
+  },
+  "get_unlimited_plan": {
+    "message": "查看 Provider 選項"
+  },
+  "glarity_not_use_desc": {
+    "message": "YoutuLong使用您配置的 AI Provider 提供摘要、問答和字幕翻譯。您可以在設定中管理 Provider 和 API Key。",
+    "placeholders": {
+      "link": {
+        "content": "$3",
+        "example": "#"
+      },
+      "plan": {
+        "content": "$2",
+        "example": "provider"
+      },
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "glarity_not_use_desc_day": {
+    "message": "YoutuLong使用您配置的 AI Provider 提供摘要、問答和字幕翻譯。您可以在設定中管理 Provider 和 API Key。",
+    "placeholders": {
+      "link": {
+        "content": "$3",
+        "example": "#"
+      },
+      "plan": {
+        "content": "$2",
+        "example": "provider"
+      },
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "glarity_unlimited_words": {
+    "message": "無限Token"
+  },
+  "glarity_use_desc": {
+    "message": "YoutuLong藉由多個AI模型，為您提供卓越的AI輔助服務。"
+  },
+  "glarity_words_size": {
+    "message": "$size$ k 個Token可用",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "glartiy_trial": {
+    "message": "Provider 設定"
+  },
+  "global_search_header_search_language": {
+    "message": "搜尋語言"
+  },
+  "global_search_header_search_language_detect": {
+    "message": "偵測語言"
+  },
+  "global_search_new_title": {
+    "message": "在英文中尋找答案"
+  },
+  "global_search_title": {
+    "message": "YoutuLong 全球搜尋：$keyword$",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "關鍵字"
+      }
+    }
+  },
+  "global_search_translated": {
+    "message": "英文結果：$keyword$...",
+    "placeholders": {
+      "keyword": {
+        "content": "$1",
+        "example": "keyword"
+      }
+    }
+  },
+  "go_plus": {
+    "message": "開啟設定"
+  },
+  "google_search": {
+    "message": "谷歌搜索"
+  },
+  "google_translate_tip": {
+    "message": "Google 翻譯"
+  },
+  "goto_chatgpt": {
+    "message": "前往 $ai$ 登錄",
+    "placeholders": {
+      "ai": {
+        "content": "$1",
+        "example": "ChatGPT"
+      }
+    }
+  },
+  "goto_options": {
+    "message": "前往編輯選項"
+  },
+  "gpt3_5tip": {
+    "message": "GPT-3.5對於免費和Plus用戶沒有限制。"
+  },
+  "gpt4_count": {
+    "message": "目前GPT-4餘量：$count$",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "gpt4_queries": {
+    "message": "$balance$ / $total$次GPT-4查詢",
+    "placeholders": {
+      "balance": {
+        "content": "$1",
+        "example": "0"
+      },
+      "total": {
+        "content": "$2",
+        "example": "0"
+      }
+    }
+  },
+  "gpt4_tip": {
+    "message": "GPT-4適用於Plus用戶，額度非常有限。"
+  },
+  "gpt_401": {
+    "message": "加載響應失敗，請檢查API密鑰。"
+  },
+  "gpt_model_tip": {
+    "message": "選擇 GPT-4 後，您將切換到 YoutuLong AI 服務處理您的數據請求"
+  },
+  "gpt_reading": {
+    "message": "GPT 閱讀"
+  },
+  "grab_size": {
+    "message": "立即享受$size$%的折扣",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "guide_desc": {
+    "message": "開始體驗YoutuLong高效閱讀總結~~"
+  },
+  "guide_title": {
+    "message": "歡迎使用YoutuLong"
+  },
+  "guide_to_glarity_mode": {
+    "message": "如果問題持續存在，請在<a id='glarity-error-guide-to-options'>設定</a>中切換其他已配置模型。"
+  },
+  "hasLogin_isFree_text": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。"
+  },
+  "hasLogin_isFree_title": {
+    "message": "免費使用額度已用完"
+  },
+  "hasLogin_noFree_day_text": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "hasLogin_noFree_day_title": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "hasLogin_noFree_text": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。"
+  },
+  "hasLogin_noFree_title": {
+    "message": "您的額度已全部使用完畢"
+  },
+  "have_azure_key": {
+    "message": "對於擁有Azure API密鑰的開發者"
+  },
+  "have_chatgpt_account": {
+    "message": "當你擁有ChatGPT帳戶時"
+  },
+  "have_claude_web_account": {
+    "message": "當您擁有Claude帳號時"
+  },
+  "have_glarity": {
+    "message": "推薦所有使用者使用"
+  },
+  "have_openai_key": {
+    "message": "對於擁有API密鑰的開發者"
+  },
+  "here": {
+    "message": "這裡"
+  },
+  "hide_global_search_header": {
+    "message": "隱藏翻譯"
+  },
+  "how_to_use": {
+    "message": "連接AI啟動摘要"
+  },
+  "i_ready": {
+    "message": "已準備好！"
+  },
+  "icon_tooltip_summarize": {
+    "message": "生成摘要"
+  },
+  "icon_tooltip_translate": {
+    "message": "翻譯"
+  },
+  "icon_tooltip_translate_cancel": {
+    "message": "取消翻譯"
+  },
+  "img_limit_size": {
+    "message": "檔案大小超過 $size$MB 限制。請重新選擇較小的檔案。",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "5"
+      }
+    }
+  },
+  "img_modal_error_button": {
+    "message": "從YoutuLong GPT-4獲取答案"
+  },
+  "img_modal_error_text": {
+    "message": "您的ChatGPT尚不能與圖片進行聊天。"
+  },
+  "important": {
+    "message": "重要"
+  },
+  "insert": {
+    "message": "插入"
+  },
+  "is_login_expires_text": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。"
+  },
+  "is_login_expires_tip": {
+    "message": "<a id='glarity-error-guide-to-options'>請打開設定，選擇其他 Provider 或配置 API Key。</a>"
+  },
+  "keep_this_tip": {
+    "message": "保持此選項卡可以使ChatGPT更穩定。"
+  },
+  "keywords_not_null": {
+    "message": "關鍵字不能為空"
+  },
+  "language": {
+    "message": "語言"
+  },
+  "language_tip": {
+    "message": "針對AI回應，預設語言為「簡體中文」"
+  },
+  "launch_the_sidebar": {
+    "message": "啟動側邊欄"
+  },
+  "light": {
+    "message": "淺色"
+  },
+  "like": {
+    "message": "給我們五星評價"
+  },
+  "limited_agent": {
+    "message": "提供有限的服務"
+  },
+  "limited_duration": {
+    "message": "受限於 4k 令牌長度（約30分鐘）"
+  },
+  "limited_email_summary": {
+    "message": "遵守 ChatGPT 政策"
+  },
+  "limited_pdf_summary": {
+    "message": "最多支援 4 頁 PDF"
+  },
+  "limited_qa_summary": {
+    "message": "最多支援 4K 文字令牌長度的問題"
+  },
+  "limited_search_summary": {
+    "message": "僅支援最多 4K 文字令牌的資料"
+  },
+  "limited_side_summary": {
+    "message": "僅支援一個翻譯流"
+  },
+  "limited_summary": {
+    "message": "僅支援總結最多 4K 文字令牌"
+  },
+  "limited_time_discount": {
+    "message": "限時優惠"
+  },
+  "llm_translate_tip": {
+    "message": "AI LLM 引擎"
+  },
+  "loading": {
+    "message": "載入中"
+  },
+  "log_out": {
+    "message": "登出"
+  },
+  "login": {
+    "message": "登入"
+  },
+  "login_chatGpt_tip": {
+    "message": "登錄ChatGPT網站使用YoutuLong摘要。"
+  },
+  "login_chatgpt_and_refresh_page": {
+    "message": "請登錄 $ai$ 並刷新此頁面",
+    "placeholders": {
+      "ai": {
+        "content": "$1",
+        "example": "ChatGPT"
+      }
+    }
+  },
+  "login_tip": {
+    "message": "請登錄並通過{{site}}的Cloudflare驗證"
+  },
+  "lone_text_tip": {
+    "message": "切換至'YoutuLong'模式，體驗由更強大的AI生成的更佳摘要"
+  },
+  "long_content": {
+    "message": "長內容"
+  },
+  "mail_ideas_of_reply": {
+    "message": "回覆提議"
+  },
+  "mail_reply": {
+    "message": "郵件回覆與摘要"
+  },
+  "mail_reply_button": {
+    "message": "快速回覆郵件"
+  },
+  "mail_reply_button_display": {
+    "message": "在郵件頁面上顯示'快速回覆'按鈕(支援Gmail、Zoho郵件)"
+  },
+  "mail_reply_button_none": {
+    "message": "在郵件頁面上隱藏'快速回覆'按鈕"
+  },
+  "mail_reply_button_tip": {
+    "message": "當您訪問您的郵件內容時："
+  },
+  "mail_reply_language": {
+    "message": "回覆郵件的語言"
+  },
+  "mail_reply_language_tip": {
+    "message": "適用於您使用快速回覆郵件時生成的內容。'自動'設置將匹配原始電子郵件的語言。"
+  },
+  "mail_reply_tone": {
+    "message": "回覆郵件的語氣"
+  },
+  "mail_reply_tone_tip": {
+    "message": "將應用於生成郵件時的語氣。"
+  },
+  "mail_sender_intent": {
+    "message": "寄件人的意圖"
+  },
+  "mail_textarea_tip": {
+    "message": "請輸入要寫的內容"
+  },
+  "manually": {
+    "message": "手動"
+  },
+  "manually_tip": {
+    "message": "當手動點擊[生成摘要]按鈕時，AI會產生內容的摘要。"
+  },
+  "mastering_lookup": {
+    "message": "精通LOOKUP函數"
+  },
+  "mastering_lookup_directions": {
+    "message": "Excel函數指南"
+  },
+  "microsoft_translate_tip": {
+    "message": "Microsoft 翻譯"
+  },
+  "model_context_window": {
+    "message": "模型上下文窗口"
+  },
+  "money_month": {
+    "message": "$money$<span>/月</span>",
+    "placeholders": {
+      "money": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "more": {
+    "message": "更多"
+  },
+  "more_ways": {
+    "message": "更多方式+"
+  },
+  "my_account": {
+    "message": "我的帳號"
+  },
+  "network_timeout_tip": {
+    "message": "與AI服務的連接超時。請重新整理頁面或重新啟動設備。"
+  },
+  "new_chat": {
+    "message": "新對話"
+  },
+  "noLogin_text": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。"
+  },
+  "noLogin_title": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "no_results": {
+    "message": "無結果。"
+  },
+  "no_transcription": {
+    "message": "該視頻無可用於總結的字幕文檔..."
+  },
+  "no_translation_error_tip": {
+    "message": "GPT未返回翻譯內容，請重新嘗試翻譯"
+  },
+  "nothing_more": {
+    "message": "目前為止就這些，沒有更多的歷史記錄。"
+  },
+  "one_click_model": {
+    "message": "快捷指令預設模型"
+  },
+  "one_click_model_tip": {
+    "message": "這是文本選擇後 AI 使用的預設模型。建議保持預設設置。"
+  },
+  "one_click_prompt": {
+    "message": "快捷指令"
+  },
+  "one_click_prompt_add": {
+    "message": "新增快捷指令"
+  },
+  "one_click_prompt_add_title": {
+    "message": "快捷指令設定：新增快捷指令"
+  },
+  "one_click_prompt_again": {
+    "message": "快捷指令的名稱不能重複"
+  },
+  "one_click_prompt_always": {
+    "message": "選擇文本時總是顯示快捷指令圖示"
+  },
+  "one_click_prompt_delete_tip": {
+    "message": "這是最後快捷指令，請勿删除"
+  },
+  "one_click_prompt_disable_next": {
+    "message": "在下次訪問時禁用"
+  },
+  "one_click_prompt_disabled_global": {
+    "message": "全局禁用"
+  },
+  "one_click_prompt_disabled_site": {
+    "message": "對此網站禁用"
+  },
+  "one_click_prompt_disabled_tip": {
+    "message": "*你可以在選項中重新啟用此功能"
+  },
+  "one_click_prompt_display": {
+    "message": "選擇文本時不要顯示快捷指令圖示"
+  },
+  "one_click_prompt_edit": {
+    "message": "編輯快捷指令"
+  },
+  "one_click_prompt_example_language": {
+    "message": "若提示詞未包含該變數，將預設由AI自由輸出語言。"
+  },
+  "one_click_prompt_example_select_text": {
+    "message": "指在目前頁面選取的文字。如果提示詞中不包含此變數，選取的文字將被置於引號內，且放在提示詞的末尾。"
+  },
+  "one_click_prompt_example_tip": {
+    "message": "提示詞中可以包含哪些變數？"
+  },
+  "one_click_prompt_example_title": {
+    "message": "如何編寫快捷指令的提示詞"
+  },
+  "one_click_prompt_explain_answer": {
+    "message": "回答這問題"
+  },
+  "one_click_prompt_explain_code": {
+    "message": "解釋代碼"
+  },
+  "one_click_prompt_explain_rewrite": {
+    "message": "改寫"
+  },
+  "one_click_prompt_icon": {
+    "message": "快捷指令圖示"
+  },
+  "one_click_prompt_list": {
+    "message": "快捷指令列表"
+  },
+  "one_click_prompt_list_tip": {
+    "message": "編輯或釘住你的快捷指令"
+  },
+  "one_click_prompt_max": {
+    "message": "最多可固定5個快捷指令"
+  },
+  "one_click_prompt_min": {
+    "message": "至少必須固定一個快捷指令"
+  },
+  "one_click_prompt_name": {
+    "message": "快捷指令名稱"
+  },
+  "one_click_prompt_placeholder": {
+    "message": "請在此處貼上或輸入提示詞。模板可以包含以下任意數量的變數：{{SELECTED_TEXT}} \n {{LANGUAGE}}"
+  },
+  "one_click_prompt_prompt": {
+    "message": "指令："
+  },
+  "one_click_prompt_select_out": {
+    "message": "您提交的文字超出了限制。請提交較短的文字"
+  },
+  "one_click_prompt_tip": {
+    "message": "*擴充套件預設提供的變數。在你的提示詞中，你可以選擇使用或不使用這些變數："
+  },
+  "one_click_prompt_tip_name": {
+    "message": "變數：{{SELECTED_TEXT}}；{{LANGUAGE}}"
+  },
+  "one_click_prompt_title": {
+    "message": "提供快捷指令圖示以便閲讀"
+  },
+  "one_click_prompt_title_tip": {
+    "message": "當你選擇文本時圖示會出現"
+  },
+  "open_ai_tip": {
+    "message": "OpenAI官方API，更加穩定，按使用量計費。"
+  },
+  "open_pdf": {
+    "message": "開啟 PDF"
+  },
+  "openai_advanced_settings": {
+    "message": "進階配置（模型、溫度及其他）"
+  },
+  "openai_use_desc": {
+    "message": "官方的OpenAI API更穩定，並且收費是基於使用量的。請按照指南獲取API密鑰。"
+  },
+  "option_nav_data_panel": {
+    "message": "數據面板"
+  },
+  "option_nav_prompts": {
+    "message": "提示詞"
+  },
+  "option_nav_settings": {
+    "message": "API設定"
+  },
+  "option_nav_summary_cache": {
+    "message": "摘要快取"
+  },
+  "option_nav_subtitle": {
+    "message": "字幕翻譯"
+  },
+  "option_nav_web_translation": {
+    "message": "網頁翻譯"
+  },
+  "option_web_translation_title": {
+    "message": "網頁翻譯"
+  },
+  "option_web_translation_desc": {
+    "message": "配置普通網頁的手動翻譯入口。啟用後可透過右鍵選單或頁面圖示觸發。"
+  },
+  "option_web_translation_enabled": {
+    "message": "啟用網頁翻譯"
+  },
+  "option_web_translation_enabled_desc": {
+    "message": "預設關閉；關閉時不會主動顯示網頁翻譯入口。"
+  },
+  "option_web_translation_service": {
+    "message": "翻譯服務"
+  },
+  "option_web_translation_service_desc": {
+    "message": "用於手動網頁翻譯請求；實際可用性取決於網路和所選服務。"
+  },
+  "option_web_translation_service_google": {
+    "message": "Google 免費翻譯"
+  },
+  "option_web_translation_service_microsoft": {
+    "message": "Microsoft 免費翻譯"
+  },
+  "option_web_translation_service_current_llm": {
+    "message": "復用目前 AI 設定"
+  },
+  "option_web_translation_target_language": {
+    "message": "目標語言"
+  },
+  "option_web_translation_target_language_desc": {
+    "message": "預設跟隨介面語言；指定語言會同步到網頁翻譯運行欄位。"
+  },
+  "option_web_translation_target_follow_ui": {
+    "message": "跟隨介面語言"
+  },
+  "option_web_translation_entry": {
+    "message": "入口方式"
+  },
+  "option_web_translation_entry_desc": {
+    "message": "先啟用網頁翻譯，再選擇顯示右鍵選單或頁面圖示入口。"
+  },
+  "option_web_translation_entry_context_menu": {
+    "message": "右鍵選單"
+  },
+  "option_web_translation_entry_page_icon": {
+    "message": "頁面圖示"
+  },
+  "option_web_translation_entry_gesture": {
+    "message": "快捷觸發"
+  },
+  "option_web_translation_display_mode": {
+    "message": "顯示方式"
+  },
+  "option_web_translation_display_bilingual": {
+    "message": "雙語顯示"
+  },
+  "option_web_translation_display_replace": {
+    "message": "替換原文"
+  },
+  "option_web_translation_advanced": {
+    "message": "進階設定"
+  },
+  "option_web_translation_save": {
+    "message": "保存網頁翻譯設定"
+  },
+  "option_web_translation_saved": {
+    "message": "已保存網頁翻譯設定。右鍵選單和頁面圖示入口已按設定同步。"
+  },
+  "option": {
+    "message": "選項"
+  },
+  "option_general": {
+    "message": "API 設定"
+  },
+  "option_global_search_desc": {
+    "message": "於Google中搜尋關鍵詞時，提供英語版本搜索推薦"
+  },
+  "option_global_search_disable": {
+    "message": "於Google中禁用全球搜尋"
+  },
+  "option_global_search_enable": {
+    "message": "於Google中啟用全球搜尋"
+  },
+  "option_global_search_title": {
+    "message": "全球搜尋"
+  },
+  "option_subtitle_translate_auto_desc": {
+    "message": "啟用後，當影片播放時，雙語字幕將自動顯示。否則，您需要點擊翻譯按鈕來顯示它們"
+  },
+  "option_subtitle_translate_auto_title": {
+    "message": "自動啟用雙語字幕"
+  },
+  "option_subtitle_translate_icon_show_always": {
+    "message": "始終顯示雙語字幕圖標"
+  },
+  "option_subtitle_translate_icon_show_desc": {
+    "message": "頁面右上角提供雙語字幕快捷方式，此功能目前僅在YouTube平台上可用"
+  },
+  "option_subtitle_translate_icon_show_never": {
+    "message": "不顯示雙語字幕圖標"
+  },
+  "option_subtitle_translate_icon_show_title": {
+    "message": "雙語字幕圖標"
+  },
+  "option_subtitle_translate_server_desc": {
+    "message": "選擇字幕翻譯引擎"
+  },
+  "option_subtitle_translate_server_llm_coming": {
+    "message": "[即將推出，敬請期待！]"
+  },
+  "option_subtitle_translate_server_llm_desc": {
+    "message": "例如，ChatGPT\\OpenAI Api\\YoutuLong Mode（如果LLM無法提供翻譯服務，Google Translate 將作為備選）"
+  },
+  "option_subtitle_translate_server_llm_title": {
+    "message": "使用您的預設LLM引擎（更流暢的翻譯）"
+  },
+  "option_subtitle_translate_server_title": {
+    "message": "字幕翻譯服務"
+  },
+  "option_subtitle_translate_server_youtube_desc": {
+    "message": "由YouTube翻譯的字幕，優先考慮YouTuber上傳的字幕"
+  },
+  "option_subtitle_translate_server_youtube_title": {
+    "message": "YouTube字幕翻譯引擎"
+  },
+  "option_translate_black_list": {
+    "message": "不要翻譯以下網站"
+  },
+  "option_translate_black_list_desc": {
+    "message": "列出這裡的網站將不會自動進行翻譯。"
+  },
+  "option_translate_concurrency": {
+    "message": "每秒最大請求數"
+  },
+  "option_translate_context_menu": {
+    "message": "創建右鍵菜單"
+  },
+  "option_translate_context_menu_desc": {
+    "message": "啟用後，將在瀏覽器的右鍵菜單中添加翻譯或顯示原文的快捷方式"
+  },
+  "option_translate_context_menu_disabled": {
+    "message": "禁用"
+  },
+  "option_translate_context_menu_enabled": {
+    "message": "啟用"
+  },
+  "option_translate_disabled_sidebyside": {
+    "message": "停用譯文並排顯示"
+  },
+  "option_translate_disabled_sidebyside_desc": {
+    "message": "停用譯文並排"
+  },
+  "option_translate_disabled_sidebyside_subtitle": {
+    "message": "停用譯文並排模式"
+  },
+  "option_translate_icon": {
+    "message": "翻譯圖示"
+  },
+  "option_translate_icon_always_display": {
+    "message": "始終在頁面上顯示翻譯圖示"
+  },
+  "option_translate_icon_auto_display": {
+    "message": "在頁面上自動顯示翻譯圖示"
+  },
+  "option_translate_icon_auto_display_desc": {
+    "message": "當前頁面的語言與目標語言不同時，將自動顯示翻譯圖示。"
+  },
+  "option_translate_icon_desc": {
+    "message": "選擇此選項將顯示“翻譯”圖示。點擊翻譯圖示可啟動翻譯您正在瀏覽的網頁"
+  },
+  "option_translate_icon_never_display": {
+    "message": "隱藏翻譯圖示"
+  },
+  "option_translate_list_tip": {
+    "message": "請輸入網域名稱，支援通配符。每行輸入一個網域名稱。<br/> 例如：*.google.com, google.com/mail/*, https://www.google.com/*"
+  },
+  "option_translate_service_bing_desc": {
+    "message": "更快，無需使用令牌"
+  },
+  "option_translate_service_bing_title": {
+    "message": "微軟翻譯"
+  },
+  "option_translate_service_desc": {
+    "message": "選擇翻譯引擎"
+  },
+  "option_translate_service_glarity_desc": {
+    "message": "深度翻譯引擎將提高譯文的準確度和可讀性（翻譯加強引擎依照LLM-AI對譯文進行潤飾和優化，請確定AI服務可用）"
+  },
+  "option_translate_service_glarity_title": {
+    "message": "深度翻譯加強引擎"
+  },
+  "option_translate_service_glarity_tooltip": {
+    "message": "將滑鼠懸浮在譯文上可以查看Google翻譯版本"
+  },
+  "option_translate_service_google_desc": {
+    "message": "更迅速且不消耗token"
+  },
+  "option_translate_service_google_title": {
+    "message": "Google翻譯"
+  },
+  "option_translate_service_llm_desc": {
+    "message": "例如，OpenAI API\\YoutuLong Mode（若LLM-AI無法提供翻譯服務，將自動啟用Google翻譯提供服務）"
+  },
+  "option_translate_service_llm_title": {
+    "message": "使用預設的LLM-AI引擎（翻譯更長的文本以獲得更好的品質）"
+  },
+  "option_translate_service_prompt_custom": {
+    "message": "自訂LLM提示"
+  },
+  "option_translate_service_prompt_default": {
+    "message": "YoutuLong默認提示"
+  },
+  "option_translate_service_prompt_tip": {
+    "message": "發送給AI的指令。用{{text}}表示段落內容，{{from}}表示原語言，{{to}}表示目標語言。建議省略{{text}}並單獨提交。"
+  },
+  "option_translate_service_system_tip": {
+    "message": "指定AI的角色。使用{{ text }}表示段落的文本內容，{{ from }}表示原語言，{{ to }}表示目標語言。"
+  },
+  "option_translate_service_system_title": {
+    "message": "系統提示"
+  },
+  "option_translate_service_title": {
+    "message": "翻譯服務"
+  },
+  "option_translate_target_language": {
+    "message": "目標語言"
+  },
+  "option_translate_target_language_desc": {
+    "message": "將其他語言翻譯成您設定的語言"
+  },
+  "option_translate_target_language_same_as_glarity": {
+    "message": "與YoutuLong輸出語言相同"
+  },
+  "option_translate_target_language_select": {
+    "message": "選擇您的目標語言"
+  },
+  "option_translate_white_list": {
+    "message": "總是翻譯這些網站"
+  },
+  "option_translate_white_list_desc": {
+    "message": "以下網站將始終進行翻譯"
+  },
+  "or": {
+    "message": "或"
+  },
+  "other_value": {
+    "message": "其他值"
+  },
+  "other_value_placeholder": {
+    "message": "請輸入最大Token數"
+  },
+  "other_value_valid": {
+    "message": "Token數量必須超過4096"
+  },
+  "pageSummaryEnable_display_tip": {
+    "message": "不在頁面上顯示側邊欄圖示"
+  },
+  "pageSummaryEnable_tip": {
+    "message": "始終在頁面上顯示側邊欄圖示"
+  },
+  "page_article": {
+    "message": "文章摘要"
+  },
+  "page_article_text": {
+    "message": "產生摘要中"
+  },
+  "page_bot_use": {
+    "message": "本頁面不支援摘要及相關功能"
+  },
+  "page_comment": {
+    "message": "頁面摘要"
+  },
+  "page_comment_text": {
+    "message": "總結當前評價"
+  },
+  "page_not_supported": {
+    "message": "抱歉，暫不支援該頁面"
+  },
+  "page_summary": {
+    "message": "總結頁面"
+  },
+  "page_summary_action": {
+    "message": "總結當前頁面"
+  },
+  "page_summary_shortcut": {
+    "message": "頁面自動摘要快捷鍵"
+  },
+  "page_summary_shortcut_text": {
+    "message": "使用此快捷鍵可立即摘要當前頁面"
+  },
+  "page_summary_text": {
+    "message": "生成頁面摘要中"
+  },
+  "page_video": {
+    "message": "影片摘要"
+  },
+  "page_video_text": {
+    "message": "總結當前影片內容"
+  },
+  "pdf_card_open": {
+    "message": "打開PDF AI 瀏覧模式"
+  },
+  "pdf_card_summary": {
+    "message": "歸納這份PDF"
+  },
+  "pdf_card_tip": {
+    "message": "在YoutuLong PDF AI 瀏覧模式裡頭，您可以挑選任何文字進行翻譯 或是與AI對話"
+  },
+  "pdf_card_title": {
+    "message": "PDF AI 瀏覧模式"
+  },
+  "pdf_card_translate": {
+    "message": "翻譯這份PDF"
+  },
+  "plan_all_planText": {
+    "message": "12個模型無限使用"
+  },
+  "plan_basic_planText": {
+    "message": "GPT閱讀：$size$K Tokens/ 月",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "plan_plus": {
+    "message": "進階配置"
+  },
+  "plan_plus_planText0": {
+    "message": "GPT閱讀：無限Token"
+  },
+  "plan_plus_planText2": {
+    "message": "Provider 設定"
+  },
+  "plan_plus_tip": {
+    "message": "針對專業人士"
+  },
+  "plan_pro": {
+    "message": "本地 API"
+  },
+  "plan_pro_funcList0": {
+    "message": "智能搜索"
+  },
+  "plan_pro_funcList1": {
+    "message": "搜尋摘要"
+  },
+  "plan_pro_funcList2": {
+    "message": "提  示 詞"
+  },
+  "plan_pro_funcList3": {
+    "message": "PDF摘要"
+  },
+  "plan_pro_funcList4": {
+    "message": "影片關鍵時刻"
+  },
+  "plan_pro_funcList5": {
+    "message": "使用已配置 Provider 提問"
+  },
+  "plan_pro_planText0": {
+    "message": "GPT閱讀：$size$K Tokens/ 月",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "plan_pro_planText1": {
+    "message": "快速的客戶支援"
+  },
+  "plan_pro_planText2": {
+    "message": "Provider 設定"
+  },
+  "plan_pro_tip": {
+    "message": "大部分人選擇的套餐"
+  },
+  "plan_tour": {
+    "message": "規劃旅遊行程"
+  },
+  "plan_tour_directions": {
+    "message": "針對巴塞隆納的建築攝影"
+  },
+  "plus": {
+    "message": "進階配置"
+  },
+  "plus_plan": {
+    "message": "Provider 設定"
+  },
+  "pop_tip": {
+    "message": "您可以在選項中啟用它 彈出摘要。"
+  },
+  "popup_summary": {
+    "message": "劃詞菜單"
+  },
+  "popup_summary_tip": {
+    "message": "點擊圖示顯示總結窗口"
+  },
+  "popup_summary_title": {
+    "message": "當我選中一個單詞或短語時："
+  },
+  "power_by_gpt4": {
+    "message": "由GPT-4生成："
+  },
+  "pro": {
+    "message": "本地 API"
+  },
+  "q_and_a": {
+    "message": "問答"
+  },
+  "queries_gpt4": {
+    "message": "每月$GPT-4$查詢$count$次",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "1"
+      }
+    }
+  },
+  "quick_reply": {
+    "message": "快速回覆"
+  },
+  "quota_insufficiently": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "quota_insufficiently_login": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。"
+  },
+  "quota_insufficiently_update": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。"
+  },
+  "read": {
+    "message": "智讀"
+  },
+  "read_page": {
+    "message": "閱讀此頁面"
+  },
+  "recently_used": {
+    "message": "最近使用"
+  },
+  "recommend_dish": {
+    "message": "推薦一道菜"
+  },
+  "recommend_dish_directions": {
+    "message": "給挑食的約會對象留下深刻印象"
+  },
+  "register": {
+    "message": "創建帳戶"
+  },
+  "reminder": {
+    "message": "提醒"
+  },
+  "rephrase": {
+    "message": "改寫"
+  },
+  "reset_day": {
+    "message": "$day$天後重置",
+    "placeholders": {
+      "day": {
+        "content": "$1",
+        "example": "0"
+      }
+    }
+  },
+  "response_loading": {
+    "message": "載入回覆建議中.."
+  },
+  "retry": {
+    "message": "重試"
+  },
+  "retry_translate_tip": {
+    "message": "重新翻譯所有錯誤段落"
+  },
+  "save": {
+    "message": "儲存"
+  },
+  "save_to_clipboard": {
+    "message": "儲存到剪貼簿"
+  },
+  "screenshot": {
+    "message": "截圖"
+  },
+  "screenshot_ask_ai": {
+    "message": "截圖並詢問 AI"
+  },
+  "screenshot_shortcut": {
+    "message": "截圖快捷鍵"
+  },
+  "screenshot_tip": {
+    "message": "截圖並詢問AI"
+  },
+  "screenshot_tip_text": {
+    "message": "可透過快捷鍵對頁面進行截圖"
+  },
+  "search": {
+    "message": "智慧搜尋"
+  },
+  "search_disable_choose": {
+    "message": "選擇其他語言"
+  },
+  "search_disable_choose_discover_language": {
+    "message": "搜索$language$視頻:'$keyword$'",
+    "placeholders": {
+      "keyword": {
+        "content": "$2",
+        "example": "keyword"
+      },
+      "language": {
+        "content": "$1",
+        "example": "English"
+      }
+    }
+  },
+  "search_disable_translated": {
+    "message": "頁面已由YoutuLong翻譯。點擊圖示可關閉翻譯"
+  },
+  "search_domain": {
+    "message": "在此網域內搜尋"
+  },
+  "search_felo_it_tip": {
+    "message": "有問題嗎？搜一下！"
+  },
+  "search_provides_disable": {
+    "message": "停用YouTube搜尋中的全球搜尋功能"
+  },
+  "search_provides_enable": {
+    "message": "啟用YouTube搜尋中的全球搜尋功能"
+  },
+  "search_provides_quick": {
+    "message": "提供YouTube其他語言影片的快速搜尋"
+  },
+  "search_question": {
+    "message": "問題"
+  },
+  "search_result": {
+    "message": "答案"
+  },
+  "search_summary": {
+    "message": "搜索摘要"
+  },
+  "search_summary_text": {
+    "message": "生成搜索摘要"
+  },
+  "search_term_matching_analysis": {
+    "message": "關鍵詞匹配分析"
+  },
+  "search_youTube_title": {
+    "message": "YouTube全球搜尋"
+  },
+  "security_statement": {
+    "message": "請放心，我們的產品採用最新的網路安全措施強化，保證您的郵件安全是我們的首要任務。"
+  },
+  "select_all": {
+    "message": "全選/反選"
+  },
+  "select_img": {
+    "message": "選擇圖片"
+  },
+  "select_img_doing": {
+    "message": "您想對這張圖片做啥？"
+  },
+  "select_text_doing": {
+    "message": "對選取的文字要進行什麼操作？"
+  },
+  "select_text_title": {
+    "message": "您選取的文字內容"
+  },
+  "select_valid_model": {
+    "message": "請選擇一個有效的模型"
+  },
+  "setting_tip": {
+    "message": "設定"
+  },
+  "settings": {
+    "message": "設定"
+  },
+  "show_global_search_header": {
+    "message": "顯示翻譯"
+  },
+  "show_icon": {
+    "message": "顯示YoutuLong圖示"
+  },
+  "show_icon_tip": {
+    "message": "一旦隱藏，YoutuLong圖示將不再顯示在頁面上。當然，您可以通過點擊瀏覽器擴展圖示來激活摘要功能。"
+  },
+  "sidebar_icon": {
+    "message": "側邊欄圖示"
+  },
+  "sidebar_keyboard_shortcut": {
+    "message": "側邊欄快速鍵"
+  },
+  "sidebar_keyboard_shortcut_subtitle": {
+    "message": "使用快速鍵開啟側邊欄。"
+  },
+  "sidebar_tip": {
+    "message": "通過位於頁面右下角的圖示訪問YoutuLong Copilot側邊欄。您可以拖動圖示實現上下移動圖示"
+  },
+  "sign_in": {
+    "message": "登入"
+  },
+  "sign_in_expires": {
+    "message": "您的登入已過期，請重新登入"
+  },
+  "sign_in_glarity": {
+    "message": "請在設定中配置 AI Provider 或 API Key 後繼續使用。",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "sign_in_now": {
+    "message": "立即登入"
+  },
+  "sign_out": {
+    "message": "登出"
+  },
+  "sign_up_tip": {
+    "message": "保存您的聊天記錄，個性化您的體驗。"
+  },
+  "sign_up_title": {
+    "message": "Provider 設定"
+  },
+  "smart_search_placeholder": {
+    "message": "輸入您想深度搜尋的內容"
+  },
+  "standard": {
+    "message": "Provider 設定"
+  },
+  "start_now": {
+    "message": "馬上體驗"
+  },
+  "stop": {
+    "message": "停止"
+  },
+  "subscribe": {
+    "message": "Provider 設定"
+  },
+  "subscribe_pricing_tip": {
+    "message": "YoutuLong使用您配置的 AI Provider 提供摘要、問答和字幕翻譯。您可以在設定中管理 Provider 和 API Key。",
+    "placeholders": {
+      "link": {
+        "content": "$1",
+        "example": "#"
+      }
+    }
+  },
+  "suggest_some_names": {
+    "message": "提供一些名稱建議"
+  },
+  "suggest_some_names_directions": {
+    "message": "為我的日間咖啡廳、夜間酒吧業務"
+  },
+  "summarize_above": {
+    "message": "總結上述內容要點。"
+  },
+  "summarize_video_on_chatGPT": {
+    "message": "在 ChatGPT 裡生成總結"
+  },
+  "summary": {
+    "message": "摘要"
+  },
+  "summary_brief": {
+    "message": "簡要總結：消耗更少的Token，然而總結內容可能會有遺漏。"
+  },
+  "summary_full": {
+    "message": "對全文進行總結，然而會消耗更多的Key額度。"
+  },
+  "summary_full_title": {
+    "message": "全文內容總結"
+  },
+  "summary_support": {
+    "message": "支援總結亞馬遜產品和YouTube視頻評論。"
+  },
+  "support": {
+    "message": "支援"
+  },
+  "switch_ai_services": {
+    "message": "切換 AI 服務"
+  },
+  "switch_chatgpt_translation": {
+    "message": "ChatGPT 目前不支援 AI LLM 翻譯引擎。<br />請啟用 YoutuLong 模式以使用此功能"
+  },
+  "switch_chatgpt_translation__btn": {
+    "message": "立即切換"
+  },
+  "switch_translation_disable_global": {
+    "message": "全域停用"
+  },
+  "switch_translation_disable_next_visit": {
+    "message": "停用至下次訪問"
+  },
+  "switch_translation_disable_site": {
+    "message": "停用此網站"
+  },
+  "switch_translation_disable_tip": {
+    "message": "您可以在選項中重新啟用此功能"
+  },
+  "switch_translation_model_tip": {
+    "message": "下次翻譯生效"
+  },
+  "sync_page_content": {
+    "message": "同步頁面內容"
+  },
+  "table_chatgpt": {
+    "message": "ChatGPT 模式"
+  },
+  "table_features": {
+    "message": "功能"
+  },
+  "table_features_agent": {
+    "message": "人工智慧代理"
+  },
+  "table_features_anyPage": {
+    "message": "任何網頁的摘要"
+  },
+  "table_features_ask": {
+    "message": "向 YouTube 影片提問"
+  },
+  "table_features_email": {
+    "message": "快速回覆郵件"
+  },
+  "table_features_key": {
+    "message": "YouTube 影片重要時刻"
+  },
+  "table_features_news": {
+    "message": "新聞摘要"
+  },
+  "table_features_pdf": {
+    "message": "PDF 摘要"
+  },
+  "table_features_qa": {
+    "message": "問答優化"
+  },
+  "table_features_smart": {
+    "message": "智能搜尋"
+  },
+  "table_features_summary": {
+    "message": "影片摘要"
+  },
+  "table_features_translation": {
+    "message": "鏡像翻譯"
+  },
+  "table_features_twitter": {
+    "message": "Twitter 摘要"
+  },
+  "table_features_youtube": {
+    "message": "YouTube 影片摘要"
+  },
+  "table_glarity": {
+    "message": "使用設定"
+  },
+  "table_title_website": {
+    "message": "客製網站強化"
+  },
+  "table_title_widget": {
+    "message": "小工具"
+  },
+  "table_title_youtube": {
+    "message": "YouTube 影片強化"
+  },
+  "test_api": {
+    "message": "測試"
+  },
+  "test_key_fail": {
+    "message": "請求失敗，請重新配置金鑰。"
+  },
+  "test_key_ok": {
+    "message": "金鑰正常可用。"
+  },
+  "that_is_the_one": {
+    "message": "就是這個"
+  },
+  "theme": {
+    "message": "主題"
+  },
+  "thinking": {
+    "message": "思考中..."
+  },
+  "three_point": {
+    "message": "3個要點"
+  },
+  "three_ways_to_access": {
+    "message": ""
+  },
+  "tilLongPress": {
+    "message": "滑鼠長按"
+  },
+  "tilde": {
+    "message": "波浪號鍵"
+  },
+  "time_line": {
+    "message": "時間線"
+  },
+  "timeline_loading": {
+    "message": "載入郵件時間線中..."
+  },
+  "tips": {
+    "message": "提示"
+  },
+  "token_exceeds_limit_toast": {
+    "message": "抱歉，指令token超過了限制，請嘗試將其翻譯為英文並保存，或者減少字數。"
+  },
+  "tokens_size": {
+    "message": "$size$ 個Tokens",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "0/0"
+      }
+    }
+  },
+  "touchscreen": {
+    "message": "觸控螢幕設備選項"
+  },
+  "transcript": {
+    "message": "影片字幕"
+  },
+  "translate_img": {
+    "message": "翻譯此圖片"
+  },
+  "translate_improve_failed": {
+    "message": "重試增強翻譯"
+  },
+  "translate_it": {
+    "message": "翻譯成"
+  },
+  "translate_key": {
+    "message": "快捷翻譯方式"
+  },
+  "translate_key_tip": {
+    "message": "⭐️快捷鍵翻譯：將滑鼠懸停在文字上，並按下設定的快捷鍵即可翻譯，支持 Ctrl、Alt、Shift、波浪號鍵等多種快捷鍵。<br/>⭐️滑鼠翻譯：透過雙擊滑鼠、長按滑鼠或滑鼠滾輪單擊觸發翻譯。<br/>⭐️觸控翻譯：支持雙指、三指、四指、雙擊、三擊進行翻譯。"
+  },
+  "translate_model_tip": {
+    "message": "翻譯模型"
+  },
+  "translate_setting_tip": {
+    "message": "翻譯設定"
+  },
+  "translate_tip": {
+    "message": "翻譯"
+  },
+  "translate_tooltip_desc": {
+    "message": "提示：深度翻譯增強引擎已改良並替換了網頁上的翻譯內容。"
+  },
+  "translate_tooltip_desc_failed": {
+    "message": "加工翻譯文失敗。"
+  },
+  "translate_tooltip_desc_loading": {
+    "message": "正在加工翻譯文... 請稍候。"
+  },
+  "translate_tooltip_google_failed": {
+    "message": "噢 不好了！Google翻譯出了點問題。"
+  },
+  "translate_tooltip_hide": {
+    "message": "不再顯示此提示。"
+  },
+  "translate_tooltip_title": {
+    "message": "來自Google的翻譯："
+  },
+  "translation": {
+    "message": "翻譯"
+  },
+  "translation_languages": {
+    "message": "翻譯語言"
+  },
+  "translation_line_feed": {
+    "message": "翻譯換行設定"
+  },
+  "translation_line_feed_always": {
+    "message": "始終"
+  },
+  "translation_line_feed_auto": {
+    "message": "自動"
+  },
+  "translation_line_feed_desc": {
+    "message": "對於內容較少時始終使用換行，更為整潔。"
+  },
+  "translation_placeholder": {
+    "message": "選擇語言"
+  },
+  "translation_style": {
+    "message": "翻譯顯示樣式"
+  },
+  "translation_style_auto_highlight": {
+    "message": "智慧高亮"
+  },
+  "translation_style_blue": {
+    "message": "柔和藍"
+  },
+  "translation_style_bold": {
+    "message": "粗體"
+  },
+  "translation_style_dashed": {
+    "message": "虛線"
+  },
+  "translation_style_default": {
+    "message": "無樣式"
+  },
+  "translation_style_desc": {
+    "message": "YoutuLong是您的跨語言閱讀助手，能跨語言摘要YouTube、Google、Twitter、PDF、電子郵件以及任何網頁的內容。YoutuLong還支援免費的網頁翻譯（鏡像式翻譯）、郵件寫作輔助、網頁內容問答等功能！"
+  },
+  "translation_style_green": {
+    "message": "清新綠"
+  },
+  "translation_style_highlight": {
+    "message": "高亮"
+  },
+  "translation_style_italic": {
+    "message": "斜體"
+  },
+  "translation_style_mask": {
+    "message": "模糊效果（學習模式）"
+  },
+  "translation_style_opacity": {
+    "message": "透明度"
+  },
+  "translation_style_orange": {
+    "message": "溫暖橘"
+  },
+  "translation_style_underline": {
+    "message": "底線"
+  },
+  "translation_style_wavy": {
+    "message": "波浪線"
+  },
+  "trigger_mode": {
+    "message": "觸發模式"
+  },
+  "try_llm_translate_tip": {
+    "message": "新功能：AI LLM 引擎，翻譯更流暢"
+  },
+  "unlimited": {
+    "message": "無限版"
+  },
+  "unlimited_advanced_queries": {
+    "message": "擴展 Provider 能力"
+  },
+  "unlimited_agent": {
+    "message": "提供全面的服務"
+  },
+  "unlimited_amount": {
+    "message": "無限量"
+  },
+  "unlimited_duration": {
+    "message": "無時限"
+  },
+  "unlimited_email_summary": {
+    "message": "確保全面的隱私保護"
+  },
+  "unlimited_pdf_summary": {
+    "message": "支援最多約 300 頁的 PDF"
+  },
+  "unlimited_qa_summary": {
+    "message": "問題長度無限制"
+  },
+  "unlimited_queries_gpt4": {
+    "message": "無限次GPT-4查詢"
+  },
+  "unlimited_search_summary": {
+    "message": "廣泛的資源搜尋"
+  },
+  "unlimited_side_summary": {
+    "message": "每秒最多支援 10 個平行翻譯"
+  },
+  "unlimited_summary": {
+    "message": "全文完整摘要"
+  },
+  "upgrade_now": {
+    "message": "開啟設定"
+  },
+  "usage": {
+    "message": "剩餘量/總量"
+  },
+  "usage_reached": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "usage_used": {
+    "message": "目前 AI Provider 的使用額度已達限制。請在設定中配置其他 Provider 或 API Key 後繼續使用。"
+  },
+  "use_best_model": {
+    "message": "在本次會話中啟用更優模型"
+  },
+  "use_default": {
+    "message": "使用默認值"
+  },
+  "use_openai_enhanced": {
+    "message": "使用OpenAI API密鑰獲取更佳的總結體驗"
+  },
+  "use_openai_tip": {
+    "message": "注意：使用OpenAI API密鑰模式將提供更準確的答案。"
+  },
+  "use_page_chat": {
+    "message": "與當前頁面聊天"
+  },
+  "view_billing": {
+    "message": "查看計費詳情"
+  },
+  "web_search_result": {
+    "message": "網路搜尋結果"
+  },
+  "welcom_happy": {
+    "message": "很高興您能加入我們！"
+  },
+  "welcom_text": {
+    "message": "YoutuLong是一款利用GPT高效總結、翻譯網頁的瀏覽器擴充功能，支持跨語言總結YouTube視頻。立即開始體驗吧"
+  },
+  "welcom_title": {
+    "message": "👋 歡迎來到YoutuLong！"
+  },
+  "what_above": {
+    "message": "上述內容的主要要點是什麼？"
+  },
+  "what_squqre": {
+    "message": "144的平方根是什麼"
+  },
+  "what_squqre_directions": {
+    "message": "解這個數學問題"
+  },
+  "whitelist_sites": {
+    "message": "白名單網站"
+  },
+  "whitelist_sites_tip": {
+    "message": "僅在這些網站上顯示YoutuLong圖示（每行一個URL）。"
+  },
+  "write_message": {
+    "message": "撰寫訊息"
+  },
+  "write_message_directions": {
+    "message": "附上小貓gif圖片，為心情不佳的朋友加油打氣"
+  },
+  "write_python_script": {
+    "message": "編寫Python腳本"
+  },
+  "write_python_script_directions": {
+    "message": "用來自動發送每日電子郵件報告"
+  },
+  "write_thank_note": {
+    "message": "撰寫感謝卡"
+  },
+  "write_thank_note_directions": {
+    "message": "給我課堂上的客座講者"
+  },
+  "youtube_auto_copy": {
+    "message": "Youtube 自動複製"
+  },
+  "youtube_auto_copy_always": {
+    "message": "啟用後每次YouTube摘要後摘要內容將複製到剪貼板"
+  },
+  "youtube_auto_copy_manually": {
+    "message": "停用後每次YouTube摘要後需要手動將內容複製到剪貼板"
+  },
+  "youtube_auto_copy_tip": {
+    "message": "啟用YouTube摘要自動複製後，每次YouTube摘要後摘要內容將複製到剪貼板"
+  },
+  "youtube_search_disable": {
+    "message": "關閉此功能"
+  },
+  "youtube_subtitle_429": {
+    "message": "您的操作頻率過高，請稍後再試."
+  },
+  "youtube_video": {
+    "message": "YouTube視頻"
+  },
+  "option_nav_qa_prompts": {
+    "message": "Q-A問答",
+    "description": "Options sidebar navigation label for Q-A page"
+  },
+  "option_nav_backup_migrate": {
+    "message": "備份遷移",
+    "description": "Options sidebar navigation label for backup and migrate page"
+  }
+}

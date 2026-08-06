@@ -1,0 +1,89 @@
+{
+  "name": "__MSG_appName__",
+  "description": "__MSG_appDesc__",
+  "default_locale": "zh_CN",
+  "version": "2.0",
+  "version_name": "2.0",
+  "manifest_version": 3,
+  "icons": {
+    "16": "images/logo/logo-16.png",
+    "32": "images/logo/logo-32.png",
+    "48": "images/logo/logo-48.png",
+    "128": "images/logo/logo-128.png"
+  },
+  "host_permissions": [
+    "<all_urls>",
+    "https://*.xiaohongshu.com/"
+  ],
+  "permissions": [
+    "storage",
+    "activeTab",
+    "tabs",
+    "contextMenus",
+    "offscreen",
+    "cookies",
+    "scripting"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Click to open panel"
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content-script.js"
+      ],
+      "css": [
+        "content-script.css"
+      ]
+    }
+  ],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+M",
+        "linux": "Ctrl+M",
+        "mac": "MacCtrl+M"
+      }
+    },
+    "fast_action": {
+      "description": "__MSG_page_summary_shortcut__",
+      "suggested_key": {
+        "default": "Alt+C",
+        "linux": "Alt+C",
+        "mac": "Alt+C"
+      }
+    },
+    "screenshot_action": {
+      "description": "__MSG_screenshot_shortcut__",
+      "suggested_key": {
+        "default": "Alt+K",
+        "linux": "Alt+K",
+        "mac": "Alt+K"
+      }
+    }
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval';"
+  },
+  "web_accessible_resources": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "resources": [
+        "images/*",
+        "images/models/*"
+      ]
+    }
+  ]
+}
