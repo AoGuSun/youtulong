@@ -3,6 +3,7 @@ export const EXISTING_LLM_COMPATIBLE_CHAT_PROVIDERS = [
   'qwen',
   'moonshot',
   'minimax',
+  'custom',
 ]
 
 export const EXISTING_LLM_PROVIDER_LABELS = {
@@ -10,6 +11,7 @@ export const EXISTING_LLM_PROVIDER_LABELS = {
   qwen: 'Qwen',
   moonshot: 'Moonshot',
   minimax: 'MiniMax',
+  custom: 'Custom',
 }
 
 const DEFAULT_EXISTING_LLM_MODELS = {
@@ -17,6 +19,7 @@ const DEFAULT_EXISTING_LLM_MODELS = {
   qwen: 'qwen-flash',
   moonshot: 'moonshot-v1-8k',
   minimax: 'MiniMax-M2.5',
+  custom: '',
 }
 
 function readString(value, fallback = '') {
@@ -43,10 +46,12 @@ function createProviderOption(providerState = {}, provider = '') {
   const config = readProviderConfig(providerState, provider)
   const apiKey = readString(config.apiKey)
   if (!apiKey) return null
+  if (provider === 'custom' && !readString(config.apiUrl)) return null
 
   const model = readString(config.model, DEFAULT_EXISTING_LLM_MODELS[provider])
     || DEFAULT_EXISTING_LLM_MODELS[provider]
     || ''
+  if (!model) return null
   const providerLabel = EXISTING_LLM_PROVIDER_LABELS[provider] || provider
 
   return {

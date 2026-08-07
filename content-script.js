@@ -11246,6 +11246,8 @@ You passed in: '`+this.raw_options[e]+"'");return i};Nq.prototype._is_valid_sele
       deepseek: "images/models/deepseek.webp",
       moonshot: "images/models/kimi.png",
       minimax: "images/models/minimax.png",
+      custom: "images/models/User.png",
+      user: "images/models/User.png",
     };
 
     let activeProvider = "";

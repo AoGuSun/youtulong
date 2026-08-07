@@ -48,18 +48,21 @@ export function buildExistingLlmCompatibleChatRequest({
   provider = '',
   apiKey = '',
   model = '',
+  apiUrl = '',
   sourceLang = 'auto',
   targetLang = 'zh-CN',
   segments = [],
 } = {}) {
   const cleanProvider = readString(provider)
-  const url = resolveExistingLlmCompatibleChatUrl(cleanProvider)
+  const url = readString(apiUrl) || resolveExistingLlmCompatibleChatUrl(cleanProvider)
   if (!url) throw new Error('existing_llm_provider_not_supported')
 
   const cleanApiKey = readString(apiKey)
   if (!cleanApiKey) throw new Error('missing_existing_llm_api_key')
 
-  const requestModel = resolveExistingLlmCompatibleChatModel(cleanProvider, model)
+  const requestModel = cleanProvider === 'custom'
+    ? readString(model)
+    : resolveExistingLlmCompatibleChatModel(cleanProvider, model)
   if (!requestModel) throw new Error('missing_existing_llm_model')
 
   const prompt = buildSubtitleLlmPrompt({ segments, sourceLang, targetLang })

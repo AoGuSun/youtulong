@@ -15,6 +15,8 @@ export const CUSTOM_MODEL_PROVIDER_NAMES = Object.freeze([
   'qwen',
   'moonshot',
   'minimax',
+  'openai',
+  'google',
 ])
 
 export const DEFAULT_PROVIDER_CONFIG_STATE = {
@@ -39,6 +41,7 @@ export const DEFAULT_PROVIDER_CONFIG_STATE = {
     moonshot: { model: 'moonshot-v1-8k', apiKey: '' },
     qwen: { model: 'qwen-flash', apiKey: '' },
     minimax: { model: 'MiniMax-M2.5', apiKey: '' },
+    custom: { model: '', apiKey: '', apiUrl: '' },
   },
 }
 
