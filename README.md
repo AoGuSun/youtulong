@@ -59,8 +59,6 @@
 Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语字幕
 ```
 
-> 开发说明见 [DEVELOPMENT.md](./DEVELOPMENT.md)。
-
 ---
 
 ## 它能做什么
