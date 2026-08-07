@@ -177,11 +177,11 @@ Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语�
 
 ```text
                     ┌─ DeepSeek      ★ 推荐
-                    ├─ Qwen（通义 / 百炼）
-  YoutuLong ────────┼─ Kimi（Moonshot）
+                    ├─ Qwen
+  YoutuLong ────────┼─ Kimi
                     ├─ MiniMax
                     ├─ OpenAI
-                    └─ Gemini（Google）
+                    └─ Gemini
 ```
 
 | Provider | 说明 |
