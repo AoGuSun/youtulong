@@ -4,19 +4,19 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white)](https://www.google.com/chrome/)
-[![Version](https://img.shields.io/badge/version-2.0-brightgreen.svg)](#本地安装)
+[![Version](https://img.shields.io/badge/version-2.0-brightgreen.svg)](#下载安装)
 
 <br/>
 
 [![Download ZIP](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20ZIP-main%20%E6%9C%80%E6%96%B0%E6%BA%90%E7%A0%81-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AoGuSun/youtulong/archive/refs/heads/main.zip)
 &nbsp;
-[![Install Guide](https://img.shields.io/badge/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E-Load%20unpacked-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](#本地安装)
+[![Install Guide](https://img.shields.io/badge/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E-Load%20unpacked-0969da?style=for-the-badge&logo=googlechrome&logoColor=white)](#下载安装)
 
 在 YouTube **右侧侧栏**完成：**摘要 · 对话问答 · 双语字幕**。
 
 先判断值不值得看，再追问细节，最后对照原文。
 
-[界面位置](#界面位置) · [本地安装](#本地安装) · [它能做什么](#它能做什么) · [常见问题](#常见问题)
+[界面位置](#界面位置) · [下载安装](#下载安装) · [它能做什么](#它能做什么) · [常见问题](#常见问题)
 
 </div>
 
@@ -42,7 +42,7 @@
 
 ---
 
-## 本地安装
+## 下载安装
 
 **一键下载（始终指向 `main` 最新代码）：**
 
