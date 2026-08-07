@@ -59,8 +59,6 @@
 Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语字幕
 ```
 
-然后：侧栏看摘要 → QA 追问 → 字幕双语 → 需要时换提示词槽 / 看数据面板。
-
 > 开发说明见 [DEVELOPMENT.md](./DEVELOPMENT.md)。
 
 ---
