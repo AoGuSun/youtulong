@@ -155,7 +155,8 @@ Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语�
   YoutuLong ────────┼─ Kimi
                     ├─ MiniMax
                     ├─ OpenAI
-                    └─ Gemini
+                    ├─ Gemini
+                    └─ 自定义 API
 ```
 
 | Provider | 说明 |
@@ -166,6 +167,7 @@ Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语�
 | **MiniMax** | MiniMax API |
 | **OpenAI** | 官方 API |
 | **Gemini** | Google AI Studio / Gemini API |
+| **自定义 API** | OpenAI 兼容：自填请求地址、模型名与 API Key |
 
 > 具体可选模型名随各家更新；以选项页当前列表为准。另可能保留部分 Web/兼容入口，日常自备 Key 场景以上表为主。
 
