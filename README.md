@@ -38,7 +38,7 @@
 
 [![Download ZIP](https://img.shields.io/badge/%E4%B8%8B%E8%BD%BD%20ZIP-youtulong--main.zip-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AoGuSun/youtulong/archive/refs/heads/main.zip)
 
-> 解压后得到 `youtulong-main` 文件夹，再按下面步骤 Load unpacked。后续仓库更新不必改链接，重新下载即为最新版。
+> 解压后得到 `youtulong-main` 文件夹，再按下面步骤 Load unpacked。
 
 1. 打开 `chrome://extensions/`，开启「开发者模式」。
 2. 「加载已解压的扩展程序」→ 本仓库**根目录**（含 `manifest.json`）。
@@ -51,7 +51,7 @@ Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语�
 
 然后：侧栏看摘要 → QA 追问 → 字幕双语 → 需要时换提示词槽 / 看数据面板。
 
-> 公开仓库默认不含固定扩展 ID 的 `manifest.key`。开发说明见 [DEVELOPMENT.md](./DEVELOPMENT.md)。
+> 开发说明见 [DEVELOPMENT.md](./DEVELOPMENT.md)。
 
 ---
 
