@@ -259,6 +259,8 @@ Load unpacked → 打开视频 → 右侧出摘要 → 需要时切 QA / 双语�
 
 ## 隐私与数据
 
+完整政策见 [PRIVACY.md](./PRIVACY.md)。
+
 ```text
 [YouTube 字幕/上下文] → [YoutuLong] → [你配置的 AI API]
                          │
