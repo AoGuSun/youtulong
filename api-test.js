@@ -18,7 +18,7 @@
   // ── Provider definitions ──────────────────────────────────
   var PROVIDERS = {
     openai:   { name: 'OpenAI',   host: 'https://api.openai.com',   path: '/v1/chat/completions', model: 'gpt-4o-mini', auth: 'bearer' },
-    deepseek: { name: 'DeepSeek', host: 'https://api.deepseek.com', path: '/chat/completions',    model: 'deepseek-v4-flash', auth: 'bearer' },
+    deepseek: { name: 'DeepSeek', host: 'https://api.deepseek.com', path: '/chat/completions',    model: 'deepseek-flash', auth: 'bearer' },
     moonshot: { name: 'Kimi',     host: 'https://api.moonshot.cn',  path: '/v1/chat/completions', model: 'moonshot-v1-8k', auth: 'bearer' },
     qwen:    { name: 'Qwen',     host: 'https://dashscope.aliyuncs.com', path: '/compatible-mode/v1/chat/completions', model: 'qwen-flash', auth: 'bearer' },
     google:  { name: 'Gemini',   host: 'https://generativelanguage.googleapis.com', path: '/v1/models', model: '', auth: 'gemini' },
@@ -28,15 +28,27 @@
   // ── Test functions ────────────────────────────────────────
   function normalizeDeepSeekPayload(model) {
     var cleanModel = typeof model === 'string' ? model.trim() : '';
+    if (cleanModel === 'deepseek-flash') {
+      return {
+        model: 'deepseek-flash',
+        thinking: { type: 'disabled' }
+      };
+    }
+    if (cleanModel === 'deepseek-flash_thinking') {
+      return {
+        model: 'deepseek-flash',
+        thinking: { type: 'enabled' }
+      };
+    }
     if (!cleanModel || cleanModel === 'deepseek-v4-flash' || cleanModel === 'deepseek-chat') {
       return {
-        model: 'deepseek-v4-flash',
+        model: 'deepseek-flash',
         thinking: { type: 'disabled' }
       };
     }
     if (cleanModel === 'deepseek-v4-flash_thinking' || cleanModel === 'deepseek-reasoner') {
       return {
-        model: 'deepseek-v4-flash',
+        model: 'deepseek-flash',
         thinking: { type: 'enabled' }
       };
     }

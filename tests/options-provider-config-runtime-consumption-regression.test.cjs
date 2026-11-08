@@ -55,7 +55,7 @@ test('options OP-M3 runtime consumption exposes provider request url helpers and
 test('options OP-M3 inline provider/config fallback migrates legacy DeepSeek chat selections to v4 flash', () => {
   assert.match(
     source,
-    /function _glarityNormalizeLegacyDeepSeekProviderConfig\(t\)\{[^}]*deepseek-chat[^}]*deepseek-v4-flash/s,
+    /function _glarityNormalizeLegacyDeepSeekProviderConfig\(t\)\{[^}]*deepseek-chat[^}]*deepseek-flash/s,
     'expected options.js to keep an inline fallback normalizer for old DeepSeek chat settings',
   )
   assert.match(

@@ -15,7 +15,7 @@ export const EXISTING_LLM_PROVIDER_LABELS = {
 }
 
 const DEFAULT_EXISTING_LLM_MODELS = {
-  deepseek: 'deepseek-v4-flash',
+  deepseek: 'deepseek-flash',
   qwen: 'qwen-flash',
   moonshot: 'moonshot-v1-8k',
   minimax: 'MiniMax-M2.5',

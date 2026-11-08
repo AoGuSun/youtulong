@@ -7,10 +7,11 @@ export const COMPATIBLE_EXISTING_LLM_PROVIDER_URLS = Object.freeze({
   minimax: 'https://api.minimax.chat/v1/chat/completions',
 })
 
-const DEEPSEEK_DEFAULT_MODEL = 'deepseek-v4-flash'
+const DEEPSEEK_DEFAULT_MODEL = 'deepseek-flash'
 const DEEPSEEK_THINKING_MODELS = new Set([
   'deepseek-v4-flash_thinking',
   'deepseek-reasoner',
+  'deepseek-flash_thinking',
 ])
 
 const DEFAULT_EXISTING_LLM_MODELS = {

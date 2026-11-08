@@ -30,3 +30,7 @@ build/
 # Optional local overrides
 manifest.local.json
 *.local.json
+
+# local patch backups
+*.bak-deepseekflash-*
+*.bak-before-r2-*

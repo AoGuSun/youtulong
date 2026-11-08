@@ -15,8 +15,8 @@
   // CNY models: store prices directly in input/output
   const DEFAULT_MODELS = [
     // DeepSeek (CNY)
-    { id: 'deepseek-v4-flash',         provider: 'DeepSeek',   input: 1.00,  output: 2.00   },
-    { id: 'deepseek-v4-flash_thinking', provider: 'DeepSeek',   input: 1.00,  output: 2.00   },
+    { id: 'deepseek-flash',          provider: 'DeepSeek',   input: 1.00,  output: 2.00   },
+    { id: 'deepseek-flash_thinking', provider: 'DeepSeek',   input: 1.00,  output: 2.00   },
     // Qwen (CNY)
     { id: 'qwen-flash',                provider: 'Qwen',       input: 0.15,  output: 0.60   },
     { id: 'qwen3.5-flash',             provider: 'Qwen',       input: 0.70,  output: 2.00   },

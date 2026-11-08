@@ -66,7 +66,7 @@ for (const manifestPath of [
   'src/manifest.runtime.json',
 ]) {
   const manifest = JSON.parse(fs.readFileSync(path.join(root, manifestPath), 'utf8'));
-  assert.strictEqual(manifest.version_name, '2.0', `${manifestPath} version_name`);
+  assert.strictEqual(manifest.version_name, '2.1', `${manifestPath} version_name`);
 }
 
 const optionsHtml = fs.readFileSync(path.join(root, 'options.html'), 'utf8');

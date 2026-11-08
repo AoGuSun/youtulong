@@ -180,7 +180,7 @@ test('background runtime maps DeepSeek non-thinking aliases to official v4 flash
     })
 
     const body = JSON.parse(requestCalls[0].options.body)
-    assert.equal(body.model, 'deepseek-v4-flash')
+    assert.equal(body.model, 'deepseek-flash')
     assert.deepEqual(body.thinking, { type: 'disabled' })
   }
 })
@@ -209,7 +209,7 @@ test('background runtime maps DeepSeek thinking aliases to official v4 flash wit
     })
 
     const body = JSON.parse(requestCalls[0].options.body)
-    assert.equal(body.model, 'deepseek-v4-flash')
+    assert.equal(body.model, 'deepseek-flash')
     assert.deepEqual(body.thinking, { type: 'enabled' })
   }
 })
@@ -259,6 +259,6 @@ test('background runtime falls back empty DeepSeek models to the default v4 flas
   })
 
   const body = JSON.parse(requestCalls[0].options.body)
-  assert.equal(body.model, 'deepseek-v4-flash')
+  assert.equal(body.model, 'deepseek-flash')
   assert.deepEqual(body.thinking, { type: 'disabled' })
 })

@@ -84,7 +84,7 @@ test('compatible-chat existing LLM adapter builds request and validates numbered
   assert.equal(request.headers.Authorization, 'Bearer test-key')
 
   const body = JSON.parse(request.body)
-  assert.equal(body.model, 'deepseek-v4-flash')
+  assert.equal(body.model, 'deepseek-flash')
   assert.deepEqual(body.thinking, { type: 'disabled' })
   assert.equal(body.stream, false)
   assert.match(body.messages[0].content, /1\. Hello world\./)
@@ -125,7 +125,7 @@ test('compatible-chat existing LLM adapter maps DeepSeek thinking alias to offic
   })
 
   const body = JSON.parse(request.body)
-  assert.equal(body.model, 'deepseek-v4-flash')
+  assert.equal(body.model, 'deepseek-flash')
   assert.deepEqual(body.thinking, { type: 'enabled' })
 })
 

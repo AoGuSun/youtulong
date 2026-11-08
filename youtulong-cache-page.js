@@ -29,8 +29,8 @@
 
   // ─── 价格表（元 / 1M tokens；USD 模型运行时乘汇率）────────────────
   const COST_TABLE = {
-    'deepseek-v4-flash':     { i: 1.00,  o: 2.00  },
-    'deepseek-v4-flash_thinking': { i: 1.00,  o: 2.00  },
+    'deepseek-flash':          { i: 1.00,  o: 2.00  },
+    'deepseek-flash_thinking': { i: 1.00,  o: 2.00  },
     'deepseek-chat':         { i: 1.00,  o: 2.00  },
     'qwen-flash':            { i: 0.15,  o: 0.60  },
     'qwen3.5-flash':         { i: 0.70,  o: 2.00  },

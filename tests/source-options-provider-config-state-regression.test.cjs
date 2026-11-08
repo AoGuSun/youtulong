@@ -103,7 +103,7 @@ test('source options provider/config helper builds a normalized save patch witho
   assert.equal(input.configs.openai, undefined)
 })
 
-test('source options provider/config helper migrates legacy DeepSeek chat model to v4 flash for settings UI', async () => {
+test('source options provider/config helper migrates legacy DeepSeek chat model to the official deepseek-flash name for settings UI', async () => {
   const runtime = await loadProviderConfigRuntime()
   const input = {
     configs: {
@@ -117,8 +117,8 @@ test('source options provider/config helper migrates legacy DeepSeek chat model 
   const normalized = await runtime.normalizeProviderConfigState(input)
   const patch = runtime.buildProviderConfigPatch(input)
 
-  assert.equal(normalized.configs.deepseek.model, 'deepseek-v4-flash')
-  assert.equal(patch.configs.deepseek.model, 'deepseek-v4-flash')
+  assert.equal(normalized.configs.deepseek.model, 'deepseek-flash')
+  assert.equal(patch.configs.deepseek.model, 'deepseek-flash')
   assert.equal(input.configs.deepseek.model, 'deepseek-chat')
 })
 

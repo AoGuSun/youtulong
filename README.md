@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![Chrome Extension](https://img.shields.io/badge/Chrome-Extension-4285F4?logo=googlechrome&logoColor=white)](https://www.google.com/chrome/)
-[![Version](https://img.shields.io/badge/version-2.0-brightgreen.svg)](#下载安装)
+[![Version](https://img.shields.io/badge/version-2.1-brightgreen.svg)](#下载安装)
 
 <br/>
 

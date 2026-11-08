@@ -323,7 +323,7 @@ test('deleting a custom model removes only that model and falls back when it is 
     'deepseek-v5-flash',
   )
 
-  assert.equal(savedConfig.model, 'deepseek-v4-flash')
+  assert.equal(savedConfig.model, 'deepseek-flash')
   assert.equal(savedConfig.apiKey, 'existing-deepseek-key')
   assert.equal(savedConfig.apiUrl, 'https://api.deepseek.com/chat/completions')
   assert.deepEqual(savedConfig.customModels, [
@@ -332,7 +332,7 @@ test('deleting a custom model removes only that model and falls back when it is 
 
   const write = storageWrites.at(-1)
   assert.ok(write)
-  assert.equal(write.configs.configs.deepseek.model, 'deepseek-v4-flash')
+  assert.equal(write.configs.configs.deepseek.model, 'deepseek-flash')
   assert.equal(write.configs.configs.deepseek.customModels.length, 1)
   assert.equal(write.configs.configs.deepseek.customModels[0].model, 'deepseek-v6-flash')
 })

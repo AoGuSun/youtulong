@@ -13,37 +13,79 @@ function readProjectFile(relativePath) {
   return fs.readFileSync(path.join(projectRoot, relativePath), 'utf8')
 }
 
-test('DeepSeek default config remains the official non-thinking v4 flash model', async () => {
+test('DeepSeek default config uses the official deepseek-flash name', async () => {
   const runtime = await import(sourceProviderConfigUrl)
 
   assert.equal(
     runtime.DEFAULT_PROVIDER_CONFIG_STATE.configs.deepseek.model,
-    'deepseek-v4-flash',
+    'deepseek-flash',
   )
 })
 
-test('DeepSeek UI/runtime files expose v4 flash choices without v4 pro', () => {
-  const files = [
-    'api-test.js',
+test('DeepSeek UI lists offer only the official flash names while runtime keeps legacy aliases', () => {
+  // UI 列表：只提供官方新名（旧名从下拉/价格表移除）
+  const uiFiles = [
+    'options.js',
     'content-script.js',
     'youtulong-cache-page.js',
     'youtulong-price-ui.js',
-    'background.js',
-    'options.js',
   ]
 
-  for (const relativePath of files) {
+  for (const relativePath of uiFiles) {
     const source = readProjectFile(relativePath)
 
     assert.match(
       source,
+      /deepseek-flash/,
+      `${relativePath} should expose the official deepseek-flash model name`,
+    )
+    assert.doesNotMatch(
+      source,
+      /deepseek-v4-pro/,
+      `${relativePath} should not expose the DeepSeek v4 pro model`,
+    )
+  }
+
+  // 价格表 / 侧边栏列表里不应再出现旧名
+  for (const relativePath of ['youtulong-cache-page.js', 'youtulong-price-ui.js', 'content-script.js']) {
+    assert.doesNotMatch(
+      readProjectFile(relativePath),
       /deepseek-v4-flash/,
-      `${relativePath} should reference the active DeepSeek v4 flash model`,
+      `${relativePath} should no longer list the legacy deepseek-v4-flash name`,
+    )
+  }
+
+  // options.js 的下拉项不得再用旧名做 value/label（默认值、历史迁移逻辑允许保留旧名）
+  const optionsSource = readProjectFile('options.js')
+  assert.doesNotMatch(
+    optionsSource,
+    /value:"deepseek-v4-flash"|label:"deepseek-v4-flash"/,
+    'options.js should not offer a legacy deepseek-v4-flash option',
+  )
+  assert.match(
+    optionsSource,
+    /（旧名，当前使用）/,
+    'options.js should render a current-value fallback entry when a saved config still holds a legacy name',
+  )
+
+  // 运行时归一化：仍必须认识旧名（兼容已保存/分享的配置）
+  for (const relativePath of ['background.js', 'api-test.js']) {
+    const source = readProjectFile(relativePath)
+
+    assert.match(
+      source,
+      /deepseek-flash/,
+      `${relativePath} should resolve the official deepseek-flash name`,
+    )
+    assert.match(
+      source,
+      /deepseek-v4-flash/,
+      `${relativePath} should keep accepting the legacy deepseek-v4-flash alias`,
     )
     assert.match(
       source,
       /deepseek-v4-flash_thinking/,
-      `${relativePath} should expose the DeepSeek v4 flash thinking alias`,
+      `${relativePath} should keep accepting the legacy deepseek-v4-flash_thinking alias`,
     )
     assert.doesNotMatch(
       source.replace(/deepseek-v4-flash_thinking/g, ''),
@@ -52,33 +94,31 @@ test('DeepSeek UI/runtime files expose v4 flash choices without v4 pro', () => {
     )
   }
 
-  const optionsSource = readProjectFile('options.js')
-  const contentScriptSource = readProjectFile('content-script.js')
-
   assert.doesNotMatch(
     optionsSource,
     /value:"deepseek-chat"|label:"deepseek-chat"|children:"deepseek-chat"/,
     'options.js should not expose deepseek-chat as a selectable DeepSeek model',
   )
   assert.doesNotMatch(
-    contentScriptSource,
+    readProjectFile('content-script.js'),
     /\[G0\.deepseek,\[[^\]]*"deepseek-chat"/,
     'content-script.js should not expose deepseek-chat in the DeepSeek model list',
   )
   assert.doesNotMatch(
     readProjectFile('youtulong-price-ui.js'),
     /\{ id: 'deepseek-chat'/,
-    'price UI should not list deepseek-chat after the DeepSeek dropdown removes it',
+    'price UI should not list deepseek-chat',
+  )
+
+  assert.match(
+    optionsSource,
+    /value:"deepseek-flash",label:"deepseek-flash",children:"deepseek-flash"/,
+    'options.js should display the non-thinking DeepSeek option as deepseek-flash',
   )
   assert.match(
     optionsSource,
-    /value:"deepseek-v4-flash",label:"deepseek-v4-flash",children:"deepseek-v4-flash"/,
-    'options.js should display the non-thinking DeepSeek option as deepseek-v4-flash',
-  )
-  assert.match(
-    optionsSource,
-    /value:"deepseek-v4-flash_thinking",label:"deepseek-v4-flash_thinking",children:"deepseek-v4-flash_thinking"/,
-    'options.js should display the thinking DeepSeek option as deepseek-v4-flash_thinking',
+    /value:"deepseek-flash_thinking",label:"deepseek-flash_thinking",children:"deepseek-flash_thinking"/,
+    'options.js should display the thinking DeepSeek option as deepseek-flash_thinking',
   )
   assert.match(
     optionsSource,
@@ -86,9 +126,9 @@ test('DeepSeek UI/runtime files expose v4 flash choices without v4 pro', () => {
     'options.js should give the DeepSeek model select enough width for full model names',
   )
   assert.match(
-    contentScriptSource,
-    /\[G0\.deepseek,\["deepseek-v4-flash","deepseek-v4-flash_thinking",KH\]\]/,
-    'content-script.js should keep only the two DeepSeek V4 Flash model values in the shared model list',
+    readProjectFile('content-script.js'),
+    /\[G0\.deepseek,\["deepseek-flash","deepseek-flash_thinking",KH\]\]/,
+    'content-script.js shared model list should offer only the official flash names plus the custom sentinel',
   )
   assert.match(
     readProjectFile('background.js'),

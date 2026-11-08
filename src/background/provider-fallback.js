@@ -6,11 +6,15 @@ const COMPATIBLE_CHAT_PROVIDER_URLS = Object.freeze({
   minimax: 'https://api.minimax.chat/v1/chat/completions',
 })
 
-const DEEPSEEK_DEFAULT_MODEL = 'deepseek-v4-flash'
+const DEEPSEEK_DEFAULT_MODEL = 'deepseek-flash'
+const DEEPSEEK_FLASH_MODEL = 'deepseek-flash'
+const DEEPSEEK_FLASH_THINKING_MODEL = 'deepseek-flash_thinking'
+const DEEPSEEK_LEGACY_FLASH_MODEL = 'deepseek-v4-flash'
 const DEEPSEEK_LEGACY_CHAT_MODEL = 'deepseek-chat'
 const DEEPSEEK_THINKING_MODELS = new Set([
   'deepseek-v4-flash_thinking',
   'deepseek-reasoner',
+  DEEPSEEK_FLASH_THINKING_MODEL,
 ])
 
 export function resolveContentRiskFallbackProviderName({
@@ -43,7 +47,24 @@ function readString(value) {
 
 function resolveDeepSeekRequestConfig(model = '') {
   const cleanModel = readString(model)
-  if (!cleanModel || cleanModel === DEEPSEEK_LEGACY_CHAT_MODEL || cleanModel === DEEPSEEK_DEFAULT_MODEL) {
+  if (cleanModel === DEEPSEEK_FLASH_MODEL) {
+    return {
+      model: DEEPSEEK_FLASH_MODEL,
+      thinking: { type: 'disabled' },
+    }
+  }
+  if (cleanModel === DEEPSEEK_FLASH_THINKING_MODEL) {
+    return {
+      model: DEEPSEEK_FLASH_MODEL,
+      thinking: { type: 'enabled' },
+    }
+  }
+  if (
+    !cleanModel ||
+    cleanModel === DEEPSEEK_LEGACY_CHAT_MODEL ||
+    cleanModel === DEEPSEEK_LEGACY_FLASH_MODEL ||
+    cleanModel === DEEPSEEK_DEFAULT_MODEL
+  ) {
     return {
       model: DEEPSEEK_DEFAULT_MODEL,
       thinking: { type: 'disabled' },

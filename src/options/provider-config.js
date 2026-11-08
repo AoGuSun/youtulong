@@ -1,6 +1,6 @@
 const DEFAULT_OPENAI_MODEL = 'gpt-4o-mini'
 const DEFAULT_CLAUDE_WEB_MODEL = 'claude-3-sonnet'
-const DEEPSEEK_DEFAULT_MODEL = 'deepseek-v4-flash'
+const DEEPSEEK_DEFAULT_MODEL = 'deepseek-flash'
 const DEEPSEEK_LEGACY_CHAT_MODEL = 'deepseek-chat'
 
 export const COMPATIBLE_PROVIDER_DEFAULT_API_URLS = Object.freeze({
